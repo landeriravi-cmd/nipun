@@ -1,0 +1,66 @@
+{
+  "info": {
+    "name": "Mighty School API — Smoke (Passport)",
+    "description": "Import variables: base_url (e.g. https://api.nipunindia.com), email, password. Run Login first; token is saved for Profile.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "base_url", "value": "https://api.nipunindia.com" },
+    { "key": "email", "value": "user@example.com" },
+    { "key": "password", "value": "" },
+    { "key": "access_token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Auth — Login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "if (pm.response.code === 200) {",
+              "  var j = pm.response.json();",
+              "  if (j.data && j.data.access_token) {",
+              "    pm.collectionVariables.set('access_token', j.data.access_token);",
+              "  }",
+              "}"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Accept", "value": "application/json" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\"\n}"
+        },
+        "url": "{{base_url}}/api/login"
+      }
+    },
+    {
+      "name": "Auth — Profile (Bearer)",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [{ "key": "token", "value": "{{access_token}}", "type": "string" }]
+        },
+        "method": "GET",
+        "header": [{ "key": "Accept", "value": "application/json" }],
+        "url": "{{base_url}}/api/profile"
+      }
+    },
+    {
+      "name": "Health — Up",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/up"
+      }
+    }
+  ]
+}

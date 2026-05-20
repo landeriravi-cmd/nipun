@@ -1,0 +1,5035 @@
+{
+    "states": [
+        {
+            "name": "Andhra Pradesh",
+            "code": "AP",
+            "districts": [
+                {
+                    "name": "Anantapur",
+                    "mandals": [
+                        "Agali",
+                        "Amarapuram",
+                        "Anantapur",
+                        "Atmakur",
+                        "Bathalapalle",
+                        "Beluguppa",
+                        "Brahmasamudram",
+                        "Bukkapatnam",
+                        "Chennekothapalle",
+                        "Chilamathur",
+                        "Dharmavaram",
+                        "Gandlapenta",
+                        "Garladinne",
+                        "Gooty",
+                        "Gummagatta",
+                        "Hindupur",
+                        "Kadiri",
+                        "Kalyandurg",
+                        "Kanaganapalle",
+                        "Kanekal",
+                        "Kudair",
+                        "Kundurpi",
+                        "Madakasira",
+                        "Nallacheruvu",
+                        "Nambulipulikunta",
+                        "Pamidi",
+                        "Parigi",
+                        "Penukonda",
+                        "Puttaparthi",
+                        "Rayadurg",
+                        "Rolla",
+                        "Settur",
+                        "Singanamala",
+                        "Somandepalle",
+                        "Talupula",
+                        "Tadimarri",
+                        "Tadipatri",
+                        "Tanakal",
+                        "Uravakonda",
+                        "Vajrakarur",
+                        "Vidapanakal",
+                        "Yadiki",
+                        "Yellanur"
+                    ]
+                },
+                {
+                    "name": "Chittoor",
+                    "mandals": [
+                        "B. Kothakota",
+                        "Bangarupalem",
+                        "Baireddipalle",
+                        "Chandragiri",
+                        "Chinnagottigallu",
+                        "Chittoor",
+                        "Chowdepalle",
+                        "Gangadhara Nellore",
+                        "Gudipala",
+                        "Gurramkonda",
+                        "Irala",
+                        "Kalikiri",
+                        "Kalvakurthi",
+                        "Kambhamvaripalle",
+                        "Karvetinagaram",
+                        "Kuppam",
+                        "Madanapalle",
+                        "Mulakalacheruvu",
+                        "Nagalapuram",
+                        "Narayanavanam",
+                        "Pakala",
+                        "Palamaner",
+                        "Palasamudram",
+                        "Penumuru",
+                        "Pichatur",
+                        "Pulicherla",
+                        "Puthalapattu",
+                        "Ramakuppam",
+                        "Ramasamudram",
+                        "Renigunta",
+                        "Satyavedu",
+                        "Somala",
+                        "Srikalahasti",
+                        "Thamballapalle",
+                        "Thavanampalle",
+                        "Tirupati",
+                        "Vadamalapeta",
+                        "Varadaiahpalem",
+                        "Vedurukuppam",
+                        "Venkatagirikota",
+                        "Vijayapuram",
+                        "Yadamarri",
+                        "Yerpedu",
+                        "Yerravaripalem"
+                    ]
+                },
+                {
+                    "name": "East Godavari",
+                    "mandals": [
+                        "Addateegala",
+                        "Alamuru",
+                        "Amalapuram",
+                        "Ambajipeta",
+                        "Anaparthy",
+                        "Atreyapuram",
+                        "Biccavolu",
+                        "Chollangi",
+                        "Devipatnam",
+                        "Gokavaram",
+                        "Gollaprolu",
+                        "Jaggampeta",
+                        "Kadiam",
+                        "Kakinada Rural",
+                        "Kakinada Urban",
+                        "Karapa",
+                        "Kathipudi",
+                        "Kothapalle",
+                        "Kotananduru",
+                        "Mandapeta",
+                        "Malikipuram",
+                        "Mamidikuduru",
+                        "Mummidivaram",
+                        "P.Gannavaram",
+                        "Peddapuram",
+                        "Pedapudi",
+                        "Prathipadu",
+                        "Rajahmundry Rural",
+                        "Rajahmundry Urban",
+                        "Rajanagaram",
+                        "Rajavommangi",
+                        "Ramachandrapuram",
+                        "Rampachodavaram",
+                        "Rangampeta",
+                        "Ravulapalem",
+                        "Razole",
+                        "Rowthulapudi",
+                        "Sakhinetipalle",
+                        "Samalkot",
+                        "Sankhavaram",
+                        "Seethanagaram",
+                        "Tallarevu",
+                        "Thondangi",
+                        "Thuni",
+                        "Tuni",
+                        "Uppalaguptam",
+                        "Y.Ramavaram"
+                    ]
+                },
+                {
+                    "name": "Guntur",
+                    "mandals": [
+                        "Amaravathi",
+                        "Atchampet",
+                        "Bapatla",
+                        "Bellamkonda",
+                        "Chebrolu",
+                        "Chilakaluripet",
+                        "Chirala",
+                        "Dachepalle",
+                        "Duggirala",
+                        "Edlapadu",
+                        "Gurazala",
+                        "Guntur",
+                        "Ipur",
+                        "Kakumanu",
+                        "Karlapalem",
+                        "Kollipara",
+                        "Kollur",
+                        "Krosuru",
+                        "Macherla",
+                        "Mangalagiri",
+                        "Medikonduru",
+                        "Nadendla",
+                        "Narasaraopet",
+                        "Nekarikallu",
+                        "Nizampatam",
+                        "Pedakakani",
+                        "Pedanandipadu",
+                        "Phirangipuram",
+                        "Pittalavanipalem",
+                        "Ponnur",
+                        "Prathipadu",
+                        "Rentachintala",
+                        "Repalle",
+                        "Rompicherla",
+                        "Sattenapalle",
+                        "Tadikonda",
+                        "Tenali",
+                        "Thullur",
+                        "Tsundur",
+                        "Vatticherukuru",
+                        "Vemuru",
+                        "Vinukonda"
+                    ]
+                },
+                {
+                    "name": "Krishna",
+                    "mandals": [
+                        "Agiripalle",
+                        "Avanigadda",
+                        "Bantumilli",
+                        "Bapulapadu",
+                        "Challapalle",
+                        "Chandarlapadu",
+                        "Chatrai",
+                        "Gampalagudem",
+                        "Gannavaram",
+                        "Ghantasala",
+                        "Gudivada",
+                        "Gudlavalleru",
+                        "Ibrahimpatnam",
+                        "Jaggayyapeta",
+                        "Kanchikacherla",
+                        "Kaikaluru",
+                        "Kalidindi",
+                        "Kankipadu",
+                        "Koduru",
+                        "Kruthivennu",
+                        "Machilipatnam",
+                        "Mandavalli",
+                        "Movva",
+                        "Mudinepalle",
+                        "Mopidevi",
+                        "Mylavaram",
+                        "Nagayalanka",
+                        "Nandigama",
+                        "Nandivada",
+                        "Nuzvid",
+                        "Pamarru",
+                        "Parchur",
+                        "Pedana",
+                        "Pedaparupudi",
+                        "Penamaluru",
+                        "Reddigudem",
+                        "Tiruvuru",
+                        "Thotlavalluru",
+                        "Unguturu",
+                        "Vatsavai",
+                        "Veerullapadu",
+                        "Vissannapet",
+                        "Vuyyuru"
+                    ]
+                },
+                {
+                    "name": "Kurnool",
+                    "mandals": [
+                        "Adoni",
+                        "Allagadda",
+                        "Alur",
+                        "Aspari",
+                        "Atmakur",
+                        "Banaganapalle",
+                        "Bandi Atmakur",
+                        "Bethamcherla",
+                        "Chagalamarri",
+                        "Chippagiri",
+                        "Devanakonda",
+                        "Dhone",
+                        "Dornipadu",
+                        "Gadivemula",
+                        "Gonegandla",
+                        "Gudur",
+                        "Halaharvi",
+                        "Holagunda",
+                        "Hukeri",
+                        "Jupadu Bungalow",
+                        "Kallur",
+                        "Kodumur",
+                        "Kolimigundla",
+                        "Kosigi",
+                        "Kowthalam",
+                        "Kurnool",
+                        "Maddikera",
+                        "Mahanandi",
+                        "Mantralayam",
+                        "Midthur",
+                        "Nandavaram",
+                        "Nandyal",
+                        "Orvakal",
+                        "Owk",
+                        "Panyam",
+                        "Pattikonda",
+                        "Pamulapadu",
+                        "Rudravaram",
+                        "Sanjamala",
+                        "Sirvel",
+                        "Tuggali",
+                        "Uyyalawada",
+                        "Veldurthi",
+                        "Velgode",
+                        "Yemmiganur"
+                    ]
+                },
+                {
+                    "name": "Prakasam",
+                    "mandals": [
+                        "Addanki",
+                        "Ardhaveedu",
+                        "Bestavaripeta",
+                        "Chandrasekharapuram",
+                        "Chennasamudram",
+                        "Cherukupalle",
+                        "Chimakurthi",
+                        "Chinaganjam",
+                        "Chirala",
+                        "Cumbum",
+                        "Darsi",
+                        "Donakonda",
+                        "Giddalur",
+                        "Gudluru",
+                        "Hanumanthunipadu",
+                        "Inkollu",
+                        "Jarugumalli",
+                        "Janakavarampanguluru",
+                        "Kandukur",
+                        "Kanigiri",
+                        "Komarolu",
+                        "Konakanamitla",
+                        "Korisapadu",
+                        "Kurichedu",
+                        "Markapur",
+                        "Marripudi",
+                        "Mundlamuru",
+                        "Naguluppala Padu",
+                        "Ongole",
+                        "Pamuru",
+                        "Parchur",
+                        "Pedacherlo Palle",
+                        "Pullalacheruvu",
+                        "Podili",
+                        "Ramanujapuram",
+                        "Sankar Puram",
+                        "Singarayakonda",
+                        "Tallur",
+                        "Tangutur",
+                        "Thallur",
+                        "Tripuranthakam",
+                        "Ulavapadu",
+                        "Vetapalem",
+                        "Veligandla",
+                        "Voletivaripalem",
+                        "Yerragondapalem",
+                        "Zarugumilli"
+                    ]
+                },
+                {
+                    "name": "Nellore",
+                    "mandals": [
+                        "Allur",
+                        "Ananthasagaram",
+                        "Anumasamudrampeta",
+                        "Atmakur",
+                        "Balayapalle",
+                        "Bogole",
+                        "Buchireddipalem",
+                        "Chejerla",
+                        "Chillakur",
+                        "Chittamur",
+                        "Dagadarthi",
+                        "Doravarisatram",
+                        "Duttalur",
+                        "Gudur",
+                        "Jaladanki",
+                        "Kandra",
+                        "Kaligiri",
+                        "Kaluvoya",
+                        "Kavali",
+                        "Kodavalur",
+                        "Kondapuram",
+                        "Kovur",
+                        "Krithiventi",
+                        "Manubolu",
+                        "Marripadu",
+                        "Muttukur",
+                        "Naidupeta",
+                        "Nellore",
+                        "Ojili",
+                        "Ozili",
+                        "Pellakur",
+                        "Podalakur",
+                        "Rapur",
+                        "Sangam",
+                        "Seetharamapuram",
+                        "Sullurpeta",
+                        "Sydapuram",
+                        "Tada",
+                        "Thotapalligudur",
+                        "Udayagiri",
+                        "Vakadu",
+                        "Varikuntapadu",
+                        "Venkatagiri",
+                        "Venkatachalam",
+                        "Vidavalur"
+                    ]
+                },
+                {
+                    "name": "Srikakulam",
+                    "mandals": [
+                        "Amadalavalasa",
+                        "Bhamini",
+                        "Burja",
+                        "Etcherla",
+                        "Ganguvarisigadam",
+                        "Gara",
+                        "Hiramandalam",
+                        "Ichapuram",
+                        "Jalumuru",
+                        "Kaviti",
+                        "Kanchili",
+                        "Kotabommali",
+                        "Laveru",
+                        "Meliaputti",
+                        "Nandigam",
+                        "Narasannapeta",
+                        "Palakonda",
+                        "Palasa",
+                        "Pathapatnam",
+                        "Polaki",
+                        "Ponduru",
+                        "Ranastalam",
+                        "Saravakota",
+                        "Sarubujjili",
+                        "Sompeta",
+                        "Srikakulam",
+                        "Tekkali",
+                        "Vangara",
+                        "Veeraghattam"
+                    ]
+                },
+                {
+                    "name": "Visakhapatnam",
+                    "mandals": [
+                        "Anakapalle",
+                        "Ananthagiri",
+                        "Atchutapuram",
+                        "Bheemunipatnam",
+                        "Butchayyapeta",
+                        "Chodavaram",
+                        "Cheedikada",
+                        "Dumbriguda",
+                        "Gajuwaka",
+                        "Golugonda",
+                        "Gudem Kotha Veedhi",
+                        "Hukumpeta",
+                        "K Kotapadu",
+                        "Kasimkota",
+                        "Kotauratla",
+                        "Koyyuru",
+                        "Madugula",
+                        "Makavarapalem",
+                        "Munchangiputtu",
+                        "Nakkapalle",
+                        "Narsipatnam",
+                        "Nathavaram",
+                        "Paderu",
+                        "Padmanabham",
+                        "Paravada",
+                        "Payakaraopeta",
+                        "Pedagantyada",
+                        "Pedabayalu",
+                        "Ravikamatham",
+                        "Rolugunta",
+                        "S. Rayavaram",
+                        "S.Kota",
+                        "Sabbavaram",
+                        "Thagarapuvalasa",
+                        "Yelamanchili"
+                    ]
+                },
+                {
+                    "name": "Vizianagaram",
+                    "mandals": [
+                        "Badangi",
+                        "Balijipeta",
+                        "Bhogapuram",
+                        "Bobbili",
+                        "Bondapalle",
+                        "Cheepurupalle",
+                        "Denkada",
+                        "Gajapathinagaram",
+                        "Gantyada",
+                        "Garugubilli",
+                        "Jami",
+                        "Kothavalasa",
+                        "Kurupam",
+                        "Lakkavarapukota",
+                        "Makkuva",
+                        "Merakamudidam",
+                        "Nellimarla",
+                        "Pachipenta",
+                        "Parvathipuram",
+                        "Pusapatirega",
+                        "Ramabhadrapuram",
+                        "Salur",
+                        "Srungavarapukota",
+                        "Therlam",
+                        "Vepada",
+                        "Vizianagaram"
+                    ]
+                },
+                {
+                    "name": "West Godavari",
+                    "mandals": [
+                        "Achanta",
+                        "Akividu",
+                        "Attili",
+                        "Bhimadole",
+                        "Bhimavaram",
+                        "Buttayagudem",
+                        "Chagallu",
+                        "Chintalapudi",
+                        "Devarapalle",
+                        "Dwaraka Tirumala",
+                        "Eluru",
+                        "Ganapavaram",
+                        "Gopalapuram",
+                        "Iragavaram",
+                        "Jangareddygudem",
+                        "Jeelugumilli",
+                        "Kamavarapukota",
+                        "Kalla",
+                        "Kovvur",
+                        "Koyyalagudem",
+                        "Lingapalem",
+                        "Mogalthur",
+                        "Nallajerla",
+                        "Nidadavole",
+                        "Nidamarru",
+                        "Palacole",
+                        "Peravali",
+                        "Pentapadu",
+                        "Penugonda",
+                        "Polavaram",
+                        "Poduru",
+                        "T. Narasapuram",
+                        "Tadepalligudem",
+                        "Tallapudi",
+                        "Tanuku",
+                        "Undi",
+                        "Undrajavaram",
+                        "Unguturu",
+                        "Veeravasaram",
+                        "Velairpadu"
+                    ]
+                },
+                {
+                    "name": "YSR Kadapa",
+                    "mandals": [
+                        "Atlur",
+                        "Badvel",
+                        "Brahmamgarimatham",
+                        "Chakrayapet",
+                        "Chapad",
+                        "Chennur",
+                        "Chintakommadinne",
+                        "Chitvel",
+                        "Duvvur",
+                        "Galiveedu",
+                        "Jammalamadugu",
+                        "Kamalapuram",
+                        "Kadapa",
+                        "Kalikiri",
+                        "Khajipet",
+                        "Kodur",
+                        "Kondapuram",
+                        "Lakkireddipalle",
+                        "Lingala",
+                        "Mydukur",
+                        "Mylavaram",
+                        "Muddanur",
+                        "Nandalur",
+                        "Obulavaripalle",
+                        "Pendlimarri",
+                        "Porumamilla",
+                        "Proddatur",
+                        "Pullampet",
+                        "Pulivendla",
+                        "Rajampet",
+                        "Rajupalem",
+                        "Ramapuram",
+                        "Rayachoti",
+                        "S.Mydukur",
+                        "Sambepalle",
+                        "Sidhout",
+                        "Simhadripuram",
+                        "T.Sundupalle",
+                        "Tondur",
+                        "Vallur",
+                        "Veeraballe",
+                        "Vemula",
+                        "Vempalle",
+                        "Veerapunayunipalle",
+                        "Vontimitta",
+                        "Yerraguntla"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Telangana",
+            "code": "TS",
+            "districts": [
+                {
+          "name": "Adilabad",
+          "mandals": ["Adilabad Urban","Adilabad Rural","Bazarhathnoor","Bela","Boath","Gadiguda","Gudihathnoor","Ichoda","Indervelly","Jainad","Mavala","Narnoor","Neradigonda","Sirikonda","Talamadugu","Tamsi"]
+        },
+
+        {
+          "name": "Bhadradri Kothagudem",
+          "mandals": ["Aswapuram","Aswaraopeta","Bhadrachalam","Burgampahad","Cherla","Chunchupalle","Dammapeta","Dummugudem","Gundala","Julurpad","Kothagudem","Laxmidevipalli","Manuguru","Mulakalapalli","Palwancha","Pinapaka","Sujathanagar","Tekulapalli","Yellandu"]
+        },
+
+        {
+          "name": "Hanumakonda",
+          "mandals": ["Atmakur","Bheemadevarapalli","Dharmasagar","Elkathurthi","Hanumakonda","Hasanparthy","Kamalapur","Kazipet","Velair"]
+        },
+
+        {
+          "name": "Hyderabad",
+          "mandals": ["Amberpet","Ameerpet","Asifnagar","Bahadurpura","Bandlaguda","Charminar","Golconda","Himayatnagar","Khairatabad","Marredpally","Musheerabad","Nampally","Saidabad","Secunderabad","Shaikpet","Trimulgherry"]
+        },
+
+        {
+          "name": "Jagtial",
+          "mandals": ["Beerpur","Buggaram","Dharmapuri","Gollapalli","Ibrahimpatnam","Jagtial","Kodimial","Korutla","Mallial","Medipalli","Metpalli","Pegadapalli","Raikal","Sarangapur","Velgatoor"]
+        },
+
+        {
+          "name": "Karimnagar",
+          "mandals": ["Chigurumamidi","Choppadandi","Gangadhara","Ganneruvaram","Huzurabad","Husnabad","Jammikunta","Karimnagar","Kothapalli","Manakondur","Ramadugu","Saidapur","Shankarapatnam","Thimmapur","Veenavanka"]
+        },
+
+        {
+          "name": "Khammam",
+          "mandals": ["Bonakal","Chintakani","Enkoor","Kallur","Kamepally","Khammam Rural","Khammam Urban","Konijerla","Kusumanchi","Madhira","Mudigonda","Nelakondapally","Penuballi","Raghunadhapalem","Sathupalli","Singareddy"]
+        },
+
+        {
+          "name": "Mahabubnagar",
+          "mandals": ["Addakal","Balanagar","Bhoothpur","Chinna Chintakunta","Devarakadra","Hanwada","Jadcherla","Koilkonda","Mahabubnagar","Midjil","Mohammadabad","Nawabpet","Rajapur"]
+        },
+
+        {
+          "name": "Medak",
+          "mandals": ["Alladurg","Chegunta","Haveli Ghanpur","Kulcharam","Manoharabad","Medak","Narsapur","Papannapet","Ramayampet","Regode","Shankarampet A","Shankarampet R","Tekmal","Tupran"]
+        },
+
+        {
+          "name": "Nalgonda",
+          "mandals": ["Anumula","Chandampet","Chityal","Devarakonda","Gurrampode","Kattangur","Kethepally","Miryalaguda","Munugode","Nalgonda","Nakrekal","Nampally","Narketpally","Nidamanur","Pedda Adiserla Pally","Tipparthi"]
+        },
+
+        {
+          "name": "Nizamabad",
+          "mandals": ["Armoor","Balkonda","Bheemgal","Bodhan","Dharpally","Dichpally","Indalwai","Jakranpally","Kamareddy","Kotgiri","Mendora","Mortad","Nandipet","Navipet","Nizamabad North","Nizamabad South","Renjal","Varni"]
+        },
+
+        {
+          "name": "Rangareddy",
+          "mandals": ["Abdullapurmet","Amangal","Chevella","Farooqnagar","Gandipet","Ibrahimpatnam","Kandukur","Maheshwaram","Moinabad","Rajendranagar","Shabad","Shamshabad","Shankarpally","Talakondapally","Yacharam"]
+        },
+
+        {
+          "name": "Sangareddy",
+          "mandals": ["Ameenpur","Andole","Gummadidala","Hathnoora","Jharasangam","Kondapur","Manoor","Nagalgidda","Narayankhed","Patancheru","Pulkal","Raikode","Ramachandrapuram","Sadasivpet","Sangareddy","Zaheerabad"]
+        },
+
+        {
+          "name": "Siddipet",
+          "mandals": ["Akkannapet","Bejjanki","Chinnakodur","Doulthabad","Gajwel","Husnabad","Jagdevpur","Koheda","Kondapak","Markook","Mirdoddi","Mulugu","Raipole","Siddipet","Thoguta","Wargal"]
+        },
+
+        {
+          "name": "Warangal",
+          "mandals": ["Chennaraopet","Duggondi","Geesugonda","Khanapur","Nallabelly","Narsampet","Parvathagiri","Raiparthy","Sangam","Wardhannapet"]
+        },
+
+        {
+          "name": "Yadadri Bhuvanagiri",
+          "mandals": ["Addaguduru","Alair","Atmakur M","Bhongir","Bibinagar","Bommalaramaram","Choutuppal","Motakondur","Mothkur","Rajapet","Ramannapet","Valigonda","Yadagirigutta"]
+        },
+        {
+  "name": "Jayashankar Bhupalpally",
+  "mandals": [
+    "Bhupalpally","Chityal","Ghanpur","Kataram","Kothapally",
+    "Mahadevpur","Mogullapalle","Mutharam Mahadevpur",
+    "Palimela","Regonda","Tekumatla"
+  ]
+},
+{
+  "name": "Jogulamba Gadwal",
+  "mandals": [
+    "Alampur","Dharur","Gadwal","Ghattu",
+    "Ieeja","Itikyala","Kaloor Thimman Doddi",
+    "Manopad","Undavelli","Waddepalli"
+  ]
+},
+{
+  "name": "Kamareddy",
+  "mandals": [
+    "Banswada","Bhiknoor","Bibipet","Domakonda",
+    "Gandhari","Jukkal","Kamareddy","Lingampet",
+    "Machareddy","Madnoor","Nagireddypet",
+    "Nizamsagar","Pitlam","Rajampet","Sadasivanagar",
+    "Tadwai","Yellareddy"
+  ]
+},
+{
+  "name": "Komaram Bheem Asifabad",
+  "mandals": [
+    "Asifabad","Bejjur","Dahegaon","Jainoor",
+    "Kagaznagar","Kerameri","Kouthala",
+    "Lingapur","Penchikalpet","Rebbena",
+    "Sirpur T","Sirpur U"
+  ]
+},
+{
+  "name": "Mahabubabad",
+  "mandals": [
+    "Bayyaram","Chinnagudur","Danthalapalle",
+    "Dornakal","Garla","Guduru",
+    "Kesamudram","Kothaguda",
+    "Kuravi","Mahabubabad",
+    "Maripeda","Narsimhulapet",
+    "Thorrur"
+  ]
+},
+{
+  "name": "Mancherial",
+  "mandals": [
+    "Bellampally","Bheemaram","Chennur",
+    "Dandepally","Hajipur","Jaipur",
+    "Jannaram","Kasipet",
+    "Kotapally","Luxettipet",
+    "Mancherial","Mandamarri",
+    "Naspur","Tandur",
+    "Vemanpally"
+  ]
+},
+{
+  "name": "Medchal–Malkajgiri",
+  "mandals": [
+    "Alwal","Bachupally","Balanagar",
+    "Dundigal Gandimaisamma",
+    "Ghatkesar","Kapra",
+    "Keesara","Kukatpally",
+    "Malkajgiri","Medchal",
+    "Quthbullapur","Shamirpet",
+    "Uppal"
+  ]
+},
+{
+  "name": "Mulugu",
+  "mandals": [
+    "Eturnagaram","Govindaraopet",
+    "Mangapet","Mulugu",
+    "Tadvai","Venkatapur",
+    "Venkatapuram"
+  ]
+},
+{
+  "name": "Nagarkurnool",
+  "mandals": [
+    "Achampet","Amrabad","Balmoor",
+    "Bijinapally","Charakonda",
+    "Kalwakurthy","Kodair",
+    "Kollapur","Lingal",
+    "Nagarkurnool","Padara",
+    "Pentlavelli","Telkapally",
+    "Thimmajipet","Tadoor",
+    "Uppununthala"
+  ]
+},
+{
+  "name": "Narayanpet",
+  "mandals": [
+    "Damaragidda","Dhanwada",
+    "Kosgi","Krishna",
+    "Maddur","Maganoor",
+    "Makthal","Marikal",
+    "Narayanpet","Narva",
+    "Utkoor"
+  ]
+},
+{
+  "name": "Nirmal",
+  "mandals": [
+    "Basar","Bhainsa","Dasturabad",
+    "Dilawarpur","Kaddam",
+    "Khanapur","Kubeer",
+    "Laxmanchanda","Lokeshwaram",
+    "Mamda","Mudhole",
+    "Narsapur G","Nirmal",
+    "Sarangapur","Soan"
+  ]
+},
+{
+  "name": "Peddapalli",
+  "mandals": [
+    "Anthergaon","Dharmaram",
+    "Eligaid","Julapalli",
+    "Kamanpur","Manthani",
+    "Mutharam Manthani",
+    "Odela","Peddapalli",
+    "Ramagiri","Sultanabad"
+  ]
+},
+{
+  "name": "Rajanna Sircilla",
+  "mandals": [
+    "Boinpalli","Chandurthi",
+    "Ellanthakunta","Gambhiraopet",
+    "Konaraopet","Mustabad",
+    "Rudrangi","Sircilla",
+    "Tangallapalli","Vemulawada",
+    "Veernapalli","Yellareddypet"
+  ]
+},
+{
+  "name": "Suryapet",
+  "mandals": [
+    "Ananthagiri","Athmakur S",
+    "Chilkur","Chivvemla",
+    "Garidepally","Huzurnagar",
+    "Kodad","Mattampally",
+    "Mellachervu","Munagala",
+    "Nadigudem","Nagaram",
+    "Neredcherla","Noothankal",
+    "Penpahad","Suryapet",
+    "Thirumalagiri","Tungaturthi"
+  ]
+},
+{
+  "name": "Vikarabad",
+  "mandals": [
+    "Bantwaram","Basheerabad",
+    "Bomraspet","Chowdapur",
+    "Dharur","Doma",
+    "Kodangal","Kulkacharla",
+    "Mominpet","Nawabpet",
+    "Pargi","Peddemul",
+    "Tandur","Vikarabad",
+    "Yalal"
+  ]
+},
+{
+  "name": "Wanaparthy",
+  "mandals": [
+    "Amarchintha","Atmakur",
+    "Chinnambavi","Ghanpur",
+    "Kothakota","Madanapur",
+    "Pangal","Pebbair",
+    "Revally","Srirangapur",
+    "Wanaparthy"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Karnataka",
+            "code": "KA",
+            "districts": [
+                {
+                    "name": "Bengaluru Urban",
+                    "taluks": [
+                        "Anekal",
+                        "Bengaluru East",
+                        "Bengaluru North",
+                        "Bengaluru South",
+                        "Bommanahalli"
+                    ]
+                },
+                {
+                    "name": "Bengaluru Rural",
+                    "taluks": [
+                        "Devanahalli",
+                        "Doddaballapura",
+                        "Hosakote",
+                        "Nelamangala"
+                    ]
+                },
+                {
+                    "name": "Mysuru",
+                    "taluks": [
+                        "Hunsur",
+                        "Krishnarajanagara",
+                        "Mysuru",
+                        "Nanjangud",
+                        "Periyapatna",
+                        "T. Narasipura",
+                        "Heggadadevanakote"
+                    ]
+                },
+                {
+                    "name": "Belagavi",
+                    "taluks": [
+                        "Bailhongal",
+                        "Belagavi",
+                        "Chikodi",
+                        "Gokak",
+                        "Hukkeri",
+                        "Khanapur",
+                        "Raibag",
+                        "Ramdurg",
+                        "Saundatti",
+                        "Parasgad"
+                    ]
+                },
+                {
+                    "name": "Mangaluru",
+                    "taluks": [
+                        "Bantwal",
+                        "Belthangady",
+                        "Mangaluru",
+                        "Moodabidri",
+                        "Puttur",
+                        "Sullia"
+                    ]
+                },
+                {
+                    "name": "Hubballi-Dharwad",
+                    "taluks": [
+                        "Dharwad",
+                        "Hubballi",
+                        "Kalghatgi",
+                        "Kundgol",
+                        "Navalgund"
+                    ]
+                },
+                {
+                    "name": "Kalaburagi",
+                    "taluks": [
+                        "Afzalpur",
+                        "Aland",
+                        "Chincholi",
+                        "Chittapur",
+                        "Gulbarga",
+                        "Jevargi",
+                        "Kalagi",
+                        "Sedam"
+                    ]
+                },
+                {
+                    "name": "Tumakuru",
+                    "taluks": [
+                        "Chiknayakanhalli",
+                        "Gubbi",
+                        "Koratagere",
+                        "Kunigal",
+                        "Madhugiri",
+                        "Pavagada",
+                        "Sira",
+                        "Tiptur",
+                        "Tumakuru",
+                        "Turuvekere"
+                    ]
+                },
+                {
+                    "name": "Ballari",
+                    "taluks": [
+                        "Ballari",
+                        "Hadagalli",
+                        "Hagaribommanahalli",
+                        "Hospet",
+                        "Kottur",
+                        "Kudligi",
+                        "Sanduru",
+                        "Siruguppa"
+                    ]
+                },
+                {
+                    "name": "Shivamogga",
+                    "taluks": [
+                        "Bhadravati",
+                        "Hosanagara",
+                        "Sagara",
+                        "Shikaripura",
+                        "Shivamogga",
+                        "Soraba",
+                        "Thirthahalli"
+                    ]
+                },
+                {
+                    "name": "Vijayapura",
+                    "taluks": [
+                        "Bagewadi",
+                        "Basavana Bagewadi",
+                        "Bijapur",
+                        "Chadchan",
+                        "Indi",
+                        "Muddebihal",
+                        "Sindagi"
+                    ]
+                },
+                {
+                    "name": "Raichur",
+                    "taluks": [
+                        "Devadurga",
+                        "Lingsugur",
+                        "Manvi",
+                        "Raichur",
+                        "Sindhnur"
+                    ]
+                },
+                {
+                    "name": "Bagalkot",
+                    "taluks": [
+                        "Badami",
+                        "Bagalkot",
+                        "Bilagi",
+                        "Guledgudda",
+                        "Hungund",
+                        "Jamkhandi",
+                        "Mudhol"
+                    ]
+                },
+                {
+                    "name": "Davangere",
+                    "taluks": [
+                        "Channagiri",
+                        "Davangere",
+                        "Harihara",
+                        "Honnali",
+                        "Jagalur"
+                    ]
+                },
+                {
+                    "name": "Chitradurga",
+                    "taluks": [
+                        "Challakere",
+                        "Chitradurga",
+                        "Hiriyur",
+                        "Holalkere",
+                        "Hosadurga",
+                        "Molakalmuru"
+                    ]
+                },
+                {
+                    "name": "Udupi",
+                    "taluks": [
+                        "Brahmavara",
+                        "Karkala",
+                        "Kundapura",
+                        "Udupi"
+                    ]
+                },
+                {
+                    "name": "Hassan",
+                    "taluks": [
+                        "Alur",
+                        "Arkalgud",
+                        "Arasikere",
+                        "Belur",
+                        "Channarayapatna",
+                        "Hassan",
+                        "Holenarasipura",
+                        "Sakleshpur"
+                    ]
+                },
+                {
+                    "name": "Mandya",
+                    "taluks": [
+                        "Krishnarajpet",
+                        "Maddur",
+                        "Malavalli",
+                        "Mandya",
+                        "Nagamangala",
+                        "Pandavapura",
+                        "Shrirangapattana"
+                    ]
+                },
+                {
+                    "name": "Chikkamagaluru",
+                    "taluks": [
+                        "Ajjampura",
+                        "Birur",
+                        "Chikkamagaluru",
+                        "Kadur",
+                        "Koppa",
+                        "Mudigere",
+                        "Narasimharajapura",
+                        "Sringeri",
+                        "Tarikere"
+                    ]
+                },
+                {
+                    "name": "Kodagu",
+                    "taluks": [
+                        "Madikeri",
+                        "Somwarpet",
+                        "Virajpet"
+                    ]
+                },
+                {
+                    "name": "Chamarajanagar",
+                    "taluks": [
+                        "Chamarajanagar",
+                        "Gundlupet",
+                        "Kollegal",
+                        "Yelandur"
+                    ]
+                },
+                {
+                    "name": "Ramanagara",
+                    "taluks": [
+                        "Channapatna",
+                        "Kanakapura",
+                        "Magadi",
+                        "Ramanagara"
+                    ]
+                },
+                {
+                    "name": "Chikkaballapur",
+                    "taluks": [
+                        "Bagepalli",
+                        "Chikkaballapur",
+                        "Chintamani",
+                        "Gauribidanur",
+                        "Gudibande",
+                        "Sidlaghatta"
+                    ]
+                },
+                {
+                    "name": "Kolar",
+                    "taluks": [
+                        "Bangarapet",
+                        "Kolar",
+                        "Malur",
+                        "Mulbagal",
+                        "Srinivasapura"
+                    ]
+                },
+                {
+                    "name": "Gadag",
+                    "taluks": [
+                        "Gadag",
+                        "Lakshmeshwar",
+                        "Mundargi",
+                        "Nargund",
+                        "Ron",
+                        "Shirhatti"
+                    ]
+                },
+                {
+                    "name": "Haveri",
+                    "taluks": [
+                        "Byadgi",
+                        "Hanagal",
+                        "Harihar",
+                        "Haveri",
+                        "Ranibennur",
+                        "Savanur",
+                        "Shiggaon"
+                    ]
+                },
+                {
+                    "name": "Uttara Kannada",
+                    "taluks": [
+                        "Ankola",
+                        "Bhatkal",
+                        "Haliyal",
+                        "Honnavar",
+                        "Joida",
+                        "Karwar",
+                        "Kumta",
+                        "Mundgod",
+                        "Siddapur",
+                        "Sirsi",
+                        "Yellapur"
+                    ]
+                },
+                {
+                    "name": "Dakshina Kannada",
+                    "taluks": [
+                        "Bantwal",
+                        "Belthangady",
+                        "Mangaluru",
+                        "Puttur",
+                        "Sullia"
+                    ]
+                },
+                {
+                    "name": "Bidar",
+                    "taluks": [
+                        "Aurad",
+                        "Basavakalyan",
+                        "Bhalki",
+                        "Bidar",
+                        "Humnabad"
+                    ]
+                },
+                {
+                    "name": "Koppal",
+                    "taluks": [
+                        "Gangavathi",
+                        "Koppala",
+                        "Kushtagi",
+                        "Yelburga"
+                    ]
+                },
+                {
+                    "name": "Yadgir",
+                    "taluks": [
+                        "Shahapur",
+                        "Shorapur",
+                        "Yadgiri"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Tamil Nadu",
+            "code": "TN",
+            "districts": [
+                {
+                    "name": "Chennai",
+                    "taluks": [
+                        "Alandur",
+                        "Ambattur",
+                        "Aminjikarai",
+                        "Anna Nagar",
+                        "Egmore",
+                        "Guindy",
+                        "Madhavaram",
+                        "Madhuravoyal",
+                        "Mambalam",
+                        "Mylapore",
+                        "Perambur",
+                        "Purasawalkam",
+                        "Sholinganallur",
+                        "Thiruvottiyur",
+                        "Tondiarpet"
+                    ]
+                },
+                {
+                    "name": "Coimbatore",
+                    "taluks": [
+                        "Anaimalai",
+                        "Coimbatore North",
+                        "Coimbatore South",
+                        "Kinathukadavu",
+                        "Madukkarai",
+                        "Mettupalayam",
+                        "Perur",
+                        "Pollachi",
+                        "Sulur",
+                        "Valparai"
+                    ]
+                },
+                {
+                    "name": "Madurai",
+                    "taluks": [
+                        "Kalligudi",
+                        "Madurai East",
+                        "Madurai North",
+                        "Madurai South",
+                        "Madurai West",
+                        "Melur",
+                        "Peraiyur",
+                        "Thirumangalam",
+                        "Thiruparankundram",
+                        "Usilampatti",
+                        "Vadipatti"
+                    ]
+                },
+                {
+                    "name": "Tiruchirappalli",
+                    "taluks": [
+                        "Lalgudi",
+                        "Manapparai",
+                        "Manachanallur",
+                        "Musiri",
+                        "Srirangam",
+                        "Thottiam",
+                        "Thuraiyur",
+                        "Tiruchirappalli"
+                    ]
+                },
+                {
+                    "name": "Salem",
+                    "taluks": [
+                        "Attur",
+                        "Edappadi",
+                        "Gangavalli",
+                        "Kadayampatti",
+                        "Mettur",
+                        "Omalur",
+                        "Pethanaickenpalayam",
+                        "Salem",
+                        "Sankari",
+                        "Vazhapadi",
+                        "Yercaud"
+                    ]
+                },
+                {
+                    "name": "Tirunelveli",
+                    "taluks": [
+                        "Ambasamudram",
+                        "Cheranmahadevi",
+                        "Manur",
+                        "Nanguneri",
+                        "Palayamkottai",
+                        "Radhapuram",
+                        "Thisayanvilai",
+                        "Tirunelveli"
+                    ]
+                },
+                {
+                    "name": "Vellore",
+                    "taluks": [
+                        "Arakkonam",
+                        "Gudiyatham",
+                        "Katpadi",
+                        "Pernambut",
+                        "Vellore",
+                        "Walajah"
+                    ]
+                },
+                {
+                    "name": "Erode",
+                    "taluks": [
+                        "Anthiyur",
+                        "Bhavani",
+                        "Erode",
+                        "Gobichettipalayam",
+                        "Kodumudi",
+                        "Modakurichi",
+                        "Perundurai",
+                        "Sathyamangalam",
+                        "Thalavadi"
+                    ]
+                },
+                {
+                    "name": "Thanjavur",
+                    "taluks": [
+                        "Budalur",
+                        "Kumbakonam",
+                        "Orathanadu",
+                        "Papanasam",
+                        "Pattukottai",
+                        "Peravurani",
+                        "Thanjavur",
+                        "Thiruvaiyaru",
+                        "Thiruvidaimarudur"
+                    ]
+                },
+                {
+                    "name": "Kanchipuram",
+                    "taluks": [
+                        "Kanchipuram",
+                        "Kundrathur",
+                        "Sriperumbudur",
+                        "Uthiramerur",
+                        "Walajabad"
+                    ]
+                },
+                {
+                    "name": "Dharmapuri",
+                    "taluks": [
+                        "Dharmapuri",
+                        "Harur",
+                        "Karimangalam",
+                        "Nallampalli",
+                        "Palacode",
+                        "Pappireddipatti",
+                        "Pennagaram"
+                    ]
+                },
+                {
+                    "name": "Krishnagiri",
+                    "taluks": [
+                        "Bargur",
+                        "Denkanikottai",
+                        "Hosur",
+                        "Krishnagiri",
+                        "Pochampalli",
+                        "Shoolagiri",
+                        "Uthangarai"
+                    ]
+                },
+                {
+                    "name": "Dindigul",
+                    "taluks": [
+                        "Athoor",
+                        "Dindigul",
+                        "Guziliamparai",
+                        "Natham",
+                        "Nilakkottai",
+                        "Oddanchatram",
+                        "Palani",
+                        "Vedasandur"
+                    ]
+                },
+                {
+                    "name": "Karur",
+                    "taluks": [
+                        "Aravakurichi",
+                        "Kadavur",
+                        "Karur",
+                        "Krishnarayapuram",
+                        "Kulithalai",
+                        "Manmangalam",
+                        "Pugalur"
+                    ]
+                },
+                {
+                    "name": "Namakkal",
+                    "taluks": [
+                        "Kolli Hills",
+                        "Kumarapalayam",
+                        "Mohanur",
+                        "Namakkal",
+                        "Paramathi-Velur",
+                        "Rasipuram",
+                        "Senthamangalam",
+                        "Tiruchengode"
+                    ]
+                },
+                {
+                    "name": "Pudukkottai",
+                    "taluks": [
+                        "Alangudi",
+                        "Aranthangi",
+                        "Avudayarkoil",
+                        "Gandarvakkottai",
+                        "Illupur",
+                        "Karambakudi",
+                        "Kulathur",
+                        "Manamelkudi",
+                        "Ponnamaravathi",
+                        "Pudukkottai",
+                        "Thirumayam",
+                        "Viralimalai"
+                    ]
+                },
+                {
+                    "name": "Ramanathapuram",
+                    "taluks": [
+                        "Bogalur",
+                        "Kadaladi",
+                        "Kamuthi",
+                        "Kilakarai",
+                        "Mudukulathur",
+                        "Paramakudi",
+                        "Rajasingamangalam",
+                        "Ramanathapuram",
+                        "Thiruvadanai"
+                    ]
+                },
+                {
+                    "name": "Cuddalore",
+                    "taluks": [
+                        "Bhuvanagiri",
+                        "Chidambaram",
+                        "Cuddalore",
+                        "Kattumannarkoil",
+                        "Kurinjipadi",
+                        "Panruti",
+                        "Tittakudi",
+                        "Veppur",
+                        "Virudhachalam"
+                    ]
+                },
+                {
+                    "name": "Nagapattinam",
+                    "taluks": [
+                        "Kilvelur",
+                        "Kuttalam",
+                        "Mayiladuthurai",
+                        "Nagapattinam",
+                        "Sirkali",
+                        "Tharangambadi",
+                        "Thirukkuvalai",
+                        "Vedaranyam"
+                    ]
+                },
+                {
+                    "name": "Tiruvarur",
+                    "taluks": [
+                        "Kodavasal",
+                        "Koothanallur",
+                        "Mannargudi",
+                        "Nannilam",
+                        "Needamangalam",
+                        "Thiruthuraipoondi",
+                        "Tiruvarur",
+                        "Valangaiman"
+                    ]
+                },
+                {
+                    "name": "Ariyalur",
+                    "taluks": [
+                        "Andimadam",
+                        "Ariyalur",
+                        "Jayankondam",
+                        "Sendurai"
+                    ]
+                },
+                {
+                    "name": "Perambalur",
+                    "taluks": [
+                        "Alathur",
+                        "Kunnam",
+                        "Perambalur",
+                        "Veppanthattai"
+                    ]
+                },
+                {
+                    "name": "Nilgiris",
+                    "taluks": [
+                        "Coonoor",
+                        "Gudalur",
+                        "Kotagiri",
+                        "Kundah",
+                        "Panthalur",
+                        "Udhagamandalam"
+                    ]
+                },
+                {
+                    "name": "Theni",
+                    "taluks": [
+                        "Andipatti",
+                        "Bodinayakkanur",
+                        "Periyakulam",
+                        "Theni",
+                        "Uthamapalayam"
+                    ]
+                },
+                {
+                    "name": "Sivagangai",
+                    "taluks": [
+                        "Devakottai",
+                        "Ilayankudi",
+                        "Kalaiyarkovil",
+                        "Karaikudi",
+                        "Manamadurai",
+                        "Singampunari",
+                        "Sivaganga",
+                        "Thirupathur",
+                        "Tirupuvanam"
+                    ]
+                },
+                {
+                    "name": "Virudhunagar",
+                    "taluks": [
+                        "Aruppukkottai",
+                        "Kariapatti",
+                        "Rajapalayam",
+                        "Sathur",
+                        "Sivakasi",
+                        "Srivilliputhur",
+                        "Tiruchuli",
+                        "Vembakottai",
+                        "Virudhunagar",
+                        "Watrap"
+                    ]
+                },
+                {
+                    "name": "Thoothukudi",
+                    "taluks": [
+                        "Eral",
+                        "Ettayapuram",
+                        "Kayathar",
+                        "Kovilpatti",
+                        "Ottapidaram",
+                        "Sattankulam",
+                        "Srivaikuntam",
+                        "Tiruchendur",
+                        "Thoothukudi",
+                        "Vilathikulam"
+                    ]
+                },
+                {
+                    "name": "Tenkasi",
+                    "taluks": [
+                        "Alattur",
+                        "Kadayanallur",
+                        "Sankarankovil",
+                        "Shenkottai",
+                        "Sivagiri",
+                        "Tenkasi",
+                        "Veerakeralampudur"
+                    ]
+                },
+                {
+                    "name": "Kanyakumari",
+                    "taluks": [
+                        "Agasteeswaram",
+                        "Kalkulam",
+                        "Killiyoor",
+                        "Thovalai",
+                        "Vilavancode"
+                    ]
+                },
+                {
+                    "name": "Tiruppur",
+                    "taluks": [
+                        "Avinashi",
+                        "Dharapuram",
+                        "Kangeyam",
+                        "Madathukkulam",
+                        "Palladam",
+                        "Tiruppur",
+                        "Udumalaipettai"
+                    ]
+                },
+                {
+                    "name": "Ranipet",
+                    "taluks": [
+                        "Arakkonam",
+                        "Arcot",
+                        "Kalavai",
+                        "Nemili",
+                        "Ranipet",
+                        "Walajah"
+                    ]
+                },
+                {
+                    "name": "Tirupattur",
+                    "taluks": [
+                        "Ambur",
+                        "Natrampalli",
+                        "Tirupattur",
+                        "Vaniyambadi"
+                    ]
+                },
+                {
+                    "name": "Villupuram",
+                    "taluks": [
+                        "Gingee",
+                        "Kandachipuram",
+                        "Marakkanam",
+                        "Melmalaiyanur",
+                        "Thiruvennainallur",
+                        "Tindivanam",
+                        "Vanur",
+                        "Villupuram",
+                        "Vikravandi"
+                    ]
+                },
+                {
+                    "name": "Kallakurichi",
+                    "taluks": [
+                        "Chinnaselam",
+                        "Kallakurichi",
+                        "Sankarapuram",
+                        "Tirukoilur",
+                        "Ulundurpet"
+                    ]
+                },
+                {
+                    "name": "Tiruvannamalai",
+                    "taluks": [
+                        "Arni",
+                        "Chengam",
+                        "Chetpet",
+                        "Cheyyar",
+                        "Jamunamarathur",
+                        "Kalasapakkam",
+                        "Kilpennathur",
+                        "Polur",
+                        "Thandrampattu",
+                        "Thandarampattu",
+                        "Tiruvannamalai",
+                        "Vandavasi",
+                        "Vembakkam"
+                    ]
+                },
+                {
+                    "name": "Chengalpattu",
+                    "taluks": [
+                        "Chengalpattu",
+                        "Cheyyur",
+                        "Maduranthakam",
+                        "Pallavaram",
+                        "Tambaram",
+                        "Tirukalukundram",
+                        "Thiruporur",
+                        "Vandalur"
+                    ]
+                },
+                {
+                    "name": "Tiruvallur",
+                    "taluks": [
+                        "Avadi",
+                        "Gummidipoondi",
+                        "Pallipattu",
+                        "Ponneri",
+                        "Poonamallee",
+                        "R.K. Pet",
+                        "Tiruttani",
+                        "Tiruvallur",
+                        "Uthukottai"
+                    ]
+                },
+                {
+                    "name": "Kancheepuram",
+                    "taluks": [
+                        "Kanchipuram",
+                        "Kundrathur",
+                        "Sriperumbudur",
+                        "Uthiramerur",
+                        "Walajabad"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Maharashtra",
+            "code": "MH",
+            "districts": [
+                {
+                    "name": "Mumbai City",
+                    "taluks": [
+                        "Mumbai City"
+                    ]
+                },
+                {
+                    "name": "Mumbai Suburban",
+                    "taluks": [
+                        "Andheri",
+                        "Borivali",
+                        "Kurla"
+                    ]
+                },
+                {
+                    "name": "Pune",
+                    "taluks": [
+                        "Baramati",
+                        "Bhor",
+                        "Daund",
+                        "Haveli",
+                        "Indapur",
+                        "Junnar",
+                        "Khed",
+                        "Mawal",
+                        "Mulshi",
+                        "Pune City",
+                        "Purandhar",
+                        "Shirur",
+                        "Velhe"
+                    ]
+                },
+                {
+                    "name": "Nagpur",
+                    "taluks": [
+                        "Bhiwapur",
+                        "Hingna",
+                        "Kalameshwar",
+                        "Kamptee",
+                        "Katol",
+                        "Kuhi",
+                        "Mouda",
+                        "Nagpur Rural",
+                        "Nagpur Urban",
+                        "Narkhed",
+                        "Parseoni",
+                        "Ramtek",
+                        "Savner",
+                        "Umred"
+                    ]
+                },
+                {
+                    "name": "Nashik",
+                    "taluks": [
+                        "Baglan",
+                        "Chandwad",
+                        "Deola",
+                        "Dindori",
+                        "Igatpuri",
+                        "Kalwan",
+                        "Malegaon",
+                        "Nandgaon",
+                        "Nashik",
+                        "Niphad",
+                        "Peint",
+                        "Sinnar",
+                        "Surgana",
+                        "Trimbakeshwar",
+                        "Yeola"
+                    ]
+                },
+                {
+                    "name": "Thane",
+                    "taluks": [
+                        "Ambarnath",
+                        "Bhiwandi",
+                        "Dahanu",
+                        "Jawhar",
+                        "Kalyan",
+                        "Murbad",
+                        "Palghar",
+                        "Shahapur",
+                        "Talasari",
+                        "Thane",
+                        "Ulhasnagar",
+                        "Vada",
+                        "Vasai",
+                        "Vikramgad"
+                    ]
+                },
+                {
+                    "name": "Aurangabad",
+                    "taluks": [
+                        "Aurangabad",
+                        "Gangapur",
+                        "Kannad",
+                        "Khuldabad",
+                        "Paithan",
+                        "Phulambri",
+                        "Sillod",
+                        "Soegaon",
+                        "Vaijapur"
+                    ]
+                },
+                {
+                    "name": "Solapur",
+                    "taluks": [
+                        "Akkalkot",
+                        "Barshi",
+                        "Karmala",
+                        "Madha",
+                        "Malshiras",
+                        "Mangalvedhe",
+                        "Mohol",
+                        "Pandharpur",
+                        "Sangole",
+                        "Solapur North",
+                        "Solapur South"
+                    ]
+                },
+                {
+                    "name": "Kolhapur",
+                    "taluks": [
+                        "Ajra",
+                        "Bhudargad",
+                        "Chandgad",
+                        "Gaganbawada",
+                        "Hatkanangle",
+                        "Kagal",
+                        "Karvir",
+                        "Panhala",
+                        "Radhanagari",
+                        "Shahuwadi",
+                        "Shirol"
+                    ]
+                },
+                {
+                    "name": "Ahmednagar",
+                    "taluks": [
+                        "Ahmednagar",
+                        "Akole",
+                        "Jamkhed",
+                        "Karjat",
+                        "Kopargaon",
+                        "Nagar",
+                        "Nevasa",
+                        "Parner",
+                        "Pathardi",
+                        "Rahata",
+                        "Rahuri",
+                        "Sangamner",
+                        "Shevgaon",
+                        "Shrigonda",
+                        "Shrirampur"
+                    ]
+                },
+                {
+                    "name": "Satara",
+                    "taluks": [
+                        "Jaoli",
+                        "Karad",
+                        "Khandala",
+                        "Khatav",
+                        "Koregaon",
+                        "Mahabaleshwar",
+                        "Man",
+                        "Patan",
+                        "Phaltan",
+                        "Satara",
+                        "Wai"
+                    ]
+                },
+                {
+                    "name": "Sangli",
+                    "taluks": [
+                        "Atpadi",
+                        "Jath",
+                        "Kadegaon",
+                        "Kavathemahankal",
+                        "Khanapur",
+                        "Miraj",
+                        "Palus",
+                        "Shirala",
+                        "Tasgaon",
+                        "Walwa"
+                    ]
+                },
+                {
+                    "name": "Ratnagiri",
+                    "taluks": [
+                        "Chiplun",
+                        "Dapoli",
+                        "Guhagar",
+                        "Khed",
+                        "Lanja",
+                        "Mandangad",
+                        "Rajapur",
+                        "Ratnagiri",
+                        "Sangameshwar"
+                    ]
+                },
+                {
+                    "name": "Sindhudurg",
+                    "taluks": [
+                        "Devgad",
+                        "Dodamarg",
+                        "Kankavli",
+                        "Kudal",
+                        "Malwan",
+                        "Sawantwadi",
+                        "Vaibhavwadi",
+                        "Vengurla"
+                    ]
+                },
+                {
+                    "name": "Raigad",
+                    "taluks": [
+                        "Alibag",
+                        "Karjat",
+                        "Khalapur",
+                        "Mahad",
+                        "Mangaon",
+                        "Mhasla",
+                        "Murud",
+                        "Panvel",
+                        "Pen",
+                        "Poladpur",
+                        "Roha",
+                        "Shrivardhan",
+                        "Sudhagad",
+                        "Tala",
+                        "Uran"
+                    ]
+                },
+                {
+                    "name": "Osmanabad",
+                    "taluks": [
+                        "Bhum",
+                        "Kallam",
+                        "Kalamb",
+                        "Lohara",
+                        "Osmanabad",
+                        "Paranda",
+                        "Tuljapur",
+                        "Umarga"
+                    ]
+                },
+                {
+                    "name": "Latur",
+                    "taluks": [
+                        "Ahmadpur",
+                        "Ausa",
+                        "Chakur",
+                        "Deoni",
+                        "Jalkot",
+                        "Latur",
+                        "Nilanga",
+                        "Renapur",
+                        "Shirur Anantpal",
+                        "Udgir"
+                    ]
+                },
+                {
+                    "name": "Beed",
+                    "taluks": [
+                        "Ambajogai",
+                        "Ashti",
+                        "Beed",
+                        "Dharur",
+                        "Georai",
+                        "Kaij",
+                        "Majalgaon",
+                        "Parli",
+                        "Patoda",
+                        "Shirur Kasar",
+                        "Wadwani"
+                    ]
+                },
+                {
+                    "name": "Nanded",
+                    "taluks": [
+                        "Ardhapur",
+                        "Bhokar",
+                        "Biloli",
+                        "Deglur",
+                        "Dharmabad",
+                        "Hadgaon",
+                        "Himayatnagar",
+                        "Kandhar",
+                        "Kinwat",
+                        "Loha",
+                        "Mahoor",
+                        "Mukhed",
+                        "Mudkhed",
+                        "Nanded",
+                        "Naigaon",
+                        "Umri"
+                    ]
+                },
+                {
+                    "name": "Hingoli",
+                    "taluks": [
+                        "Aundha Nagnath",
+                        "Basmath",
+                        "Hingoli",
+                        "Kalamnuri",
+                        "Sengaon"
+                    ]
+                },
+                {
+                    "name": "Parbhani",
+                    "taluks": [
+                        "Gangakhed",
+                        "Jintur",
+                        "Manwath",
+                        "Palam",
+                        "Parbhani",
+                        "Pathri",
+                        "Purna",
+                        "Sailu",
+                        "Sonpeth"
+                    ]
+                },
+                {
+                    "name": "Jalna",
+                    "taluks": [
+                        "Ambad",
+                        "Badnapur",
+                        "Bhokardan",
+                        "Ghansawangi",
+                        "Jafferabad",
+                        "Jalna",
+                        "Mantha",
+                        "Partur"
+                    ]
+                },
+                {
+                    "name": "Buldhana",
+                    "taluks": [
+                        "Buldana",
+                        "Chikhli",
+                        "Deulgaon Raja",
+                        "Jalgaon Jamod",
+                        "Khamgaon",
+                        "Lonar",
+                        "Malkapur",
+                        "Mehkar",
+                        "Motala",
+                        "Nandura",
+                        "Sangrampur",
+                        "Shegaon",
+                        "Sindkhed Raja"
+                    ]
+                },
+                {
+                    "name": "Akola",
+                    "taluks": [
+                        "Akola",
+                        "Akot",
+                        "Barshitakli",
+                        "Balapur",
+                        "Murtijapur",
+                        "Patur",
+                        "Telhara"
+                    ]
+                },
+                {
+                    "name": "Washim",
+                    "taluks": [
+                        "Ansing",
+                        "Karanja",
+                        "Malegaon",
+                        "Mangrulpir",
+                        "Manora",
+                        "Risod",
+                        "Washim"
+                    ]
+                },
+                {
+                    "name": "Amravati",
+                    "taluks": [
+                        "Achalpur",
+                        "Amravati",
+                        "Anjangaon Surji",
+                        "Bhatkuli",
+                        "Chandurbazar",
+                        "Chandur",
+                        "Chikhaldara",
+                        "Daryapur",
+                        "Dharni",
+                        "Dhamangaon",
+                        "Morshi",
+                        "Nandgaon Khandeshwar",
+                        "Teosa",
+                        "Warud"
+                    ]
+                },
+                {
+                    "name": "Wardha",
+                    "taluks": [
+                        "Arvi",
+                        "Ashti",
+                        "Deoli",
+                        "Hinganghat",
+                        "Karanja",
+                        "Samudrapur",
+                        "Seloo",
+                        "Wardha"
+                    ]
+                },
+                {
+                    "name": "Chandrapur",
+                    "taluks": [
+                        "Ballarpur",
+                        "Bhadravati",
+                        "Bramhapuri",
+                        "Chandrapur",
+                        "Chimur",
+                        "Gondpipri",
+                        "Jivati",
+                        "Korpana",
+                        "Mul",
+                        "Nagbhir",
+                        "Pombhurna",
+                        "Rajura",
+                        "Sawali",
+                        "Sindewahi",
+                        "Warora"
+                    ]
+                },
+                {
+                    "name": "Gadchiroli",
+                    "taluks": [
+                        "Aheri",
+                        "Armori",
+                        "Bhamragad",
+                        "Chamorshi",
+                        "Desaiganj",
+                        "Dhanora",
+                        "Etapalli",
+                        "Gadchiroli",
+                        "Korchi",
+                        "Kurkheda",
+                        "Mulchera",
+                        "Sironcha"
+                    ]
+                },
+                {
+                    "name": "Gondia",
+                    "taluks": [
+                        "Amgaon",
+                        "Arjuni Morgaon",
+                        "Deori",
+                        "Goregaon",
+                        "Gondia",
+                        "Sadak Arjuni",
+                        "Salekasa",
+                        "Tirora"
+                    ]
+                },
+                {
+                    "name": "Bhandara",
+                    "taluks": [
+                        "Bhandara",
+                        "Lakhani",
+                        "Mohadi",
+                        "Pauni",
+                        "Sakoli",
+                        "Tumsar"
+                    ]
+                },
+                {
+                    "name": "Yavatmal",
+                    "taluks": [
+                        "Arni",
+                        "Babulgaon",
+                        "Babhulgaon",
+                        "Darwha",
+                        "Digras",
+                        "Ghatanji",
+                        "Kalamb",
+                        "Kelapur",
+                        "Mahagaon",
+                        "Maregaon",
+                        "Ner",
+                        "Pusad",
+                        "Ralegaon",
+                        "Umarkhed",
+                        "Wani",
+                        "Yavatmal",
+                        "Zari Jamani"
+                    ]
+                },
+                {
+                    "name": "Nandurbar",
+                    "taluks": [
+                        "Akkalkuwa",
+                        "Akrani",
+                        "Nandurbar",
+                        "Nawapur",
+                        "Shahada",
+                        "Taloda"
+                    ]
+                },
+                {
+                    "name": "Dhule",
+                    "taluks": [
+                        "Dhule",
+                        "Sakri",
+                        "Shirpur",
+                        "Sindkheda"
+                    ]
+                },
+                {
+                    "name": "Jalgaon",
+                    "taluks": [
+                        "Amalner",
+                        "Bhadgaon",
+                        "Bhusawal",
+                        "Bodwad",
+                        "Chalisgaon",
+                        "Chopda",
+                        "Dharangaon",
+                        "Erandol",
+                        "Jalgaon",
+                        "Jamner",
+                        "Muktainagar",
+                        "Pachora",
+                        "Parola",
+                        "Raver",
+                        "Yawal"
+                    ]
+                },
+                {
+                    "name": "Ahmednagar",
+                    "taluks": [
+                        "Ahmednagar",
+                        "Akole",
+                        "Jamkhed",
+                        "Karjat",
+                        "Kopargaon",
+                        "Nagar",
+                        "Nevasa",
+                        "Parner",
+                        "Pathardi",
+                        "Rahata",
+                        "Rahuri",
+                        "Sangamner",
+                        "Shevgaon",
+                        "Shrigonda",
+                        "Shrirampur"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Gujarat",
+            "code": "GJ",
+            "districts": [
+                {
+                    "name": "Ahmedabad",
+                    "taluks": [
+                        "Ahmedabad City",
+                        "Daskroi",
+                        "Dholka",
+                        "Dholera",
+                        "Mandal",
+                        "Sanand",
+                        "Viramgam"
+                    ]
+                },
+                {
+                    "name": "Surat",
+                    "taluks": [
+                        "Bardoli",
+                        "Choryasi",
+                        "Kamrej",
+                        "Mahuva",
+                        "Mangrol",
+                        "Mandvi",
+                        "Olpad",
+                        "Palsana",
+                        "Surat City",
+                        "Umarpada"
+                    ]
+                },
+                {
+                    "name": "Vadodara",
+                    "taluks": [
+                        "Dabhoi",
+                        "Karjan",
+                        "Padra",
+                        "Savli",
+                        "Shinor",
+                        "Vadodara",
+                        "Vaghodia",
+                        "Desar"
+                    ]
+                },
+                {
+                    "name": "Rajkot",
+                    "taluks": [
+                        "Dhoraji",
+                        "Gondal",
+                        "Jasdan",
+                        "Jetpur",
+                        "Kotda Sangani",
+                        "Lodhika",
+                        "Paddhari",
+                        "Rajkot",
+                        "Upleta",
+                        "Vinchhiya"
+                    ]
+                },
+                {
+                    "name": "Bhavnagar",
+                    "taluks": [
+                        "Bhavnagar",
+                        "Gariadhar",
+                        "Ghogha",
+                        "Jesar",
+                        "Mahuva",
+                        "Palitana",
+                        "Sihor",
+                        "Talaja",
+                        "Umrala",
+                        "Vallabhipur"
+                    ]
+                },
+                {
+                    "name": "Jamnagar",
+                    "taluks": [
+                        "Dhrol",
+                        "Jamnagar",
+                        "Jamjodhpur",
+                        "Jodiya",
+                        "Kalavad",
+                        "Khambhalia",
+                        "Lalpur"
+                    ]
+                },
+                {
+                    "name": "Gandhinagar",
+                    "taluks": [
+                        "Dehgam",
+                        "Gandhinagar",
+                        "Kalol",
+                        "Mansa"
+                    ]
+                },
+                {
+                    "name": "Mehsana",
+                    "taluks": [
+                        "Becharaji",
+                        "Jotana",
+                        "Kadi",
+                        "Kheralu",
+                        "Mehsana",
+                        "Satlasana",
+                        "Unjha",
+                        "Vijapur",
+                        "Visnagar"
+                    ]
+                },
+                {
+                    "name": "Patan",
+                    "taluks": [
+                        "Chanasma",
+                        "Harij",
+                        "Patan",
+                        "Radhanpur",
+                        "Santalpur",
+                        "Sami",
+                        "Sidhpur"
+                    ]
+                },
+                {
+                    "name": "Banaskantha",
+                    "taluks": [
+                        "Amirgadh",
+                        "Bhabhar",
+                        "Danta",
+                        "Dantiwada",
+                        "Deesa",
+                        "Deodar",
+                        "Dhanera",
+                        "Kankrej",
+                        "Lakhani",
+                        "Palanpur",
+                        "Suigam",
+                        "Tharad",
+                        "Vav",
+                        "Vadgam"
+                    ]
+                },
+                {
+                    "name": "Sabarkantha",
+                    "taluks": [
+                        "Dhansura",
+                        "Himmatnagar",
+                        "Idar",
+                        "Khedbrahma",
+                        "Malpur",
+                        "Modasa",
+                        "Poshina",
+                        "Prantij",
+                        "Talod",
+                        "Vadali",
+                        "Vijaynagar"
+                    ]
+                },
+                {
+                    "name": "Anand",
+                    "taluks": [
+                        "Anand",
+                        "Anklav",
+                        "Borsad",
+                        "Khambhat",
+                        "Petlad",
+                        "Sojitra",
+                        "Tarapur",
+                        "Umreth"
+                    ]
+                },
+                {
+                    "name": "Kheda",
+                    "taluks": [
+                        "Galteshwar",
+                        "Kapadvanj",
+                        "Kathlal",
+                        "Kheda",
+                        "Mahudha",
+                        "Matar",
+                        "Mehmedabad",
+                        "Nadiad",
+                        "Thasra",
+                        "Vaso"
+                    ]
+                },
+                {
+                    "name": "Panchmahal",
+                    "taluks": [
+                        "Godhra",
+                        "Ghoghamba",
+                        "Halol",
+                        "Jambughoda",
+                        "Kalol",
+                        "Lunawada",
+                        "Morwa",
+                        "Santrampur",
+                        "Shahera"
+                    ]
+                },
+                {
+                    "name": "Mahisagar",
+                    "taluks": [
+                        "Balasinor",
+                        "Kadana",
+                        "Khanpur",
+                        "Lunawada",
+                        "Santrampur",
+                        "Virpur"
+                    ]
+                },
+                {
+                    "name": "Navsari",
+                    "taluks": [
+                        "Bansda",
+                        "Chikhli",
+                        "Gandevi",
+                        "Jalalpore",
+                        "Khergam",
+                        "Navsari",
+                        "Vansda"
+                    ]
+                },
+                {
+                    "name": "Valsad",
+                    "taluks": [
+                        "Dharampur",
+                        "Pardi",
+                        "Umbergaon",
+                        "Valsad",
+                        "Vapi"
+                    ]
+                },
+                {
+                    "name": "Tapi",
+                    "taluks": [
+                        "Dolvan",
+                        "Kukarmunda",
+                        "Nizar",
+                        "Songadh",
+                        "Uchal",
+                        "Valod",
+                        "Vyara"
+                    ]
+                },
+                {
+                    "name": "Amreli",
+                    "taluks": [
+                        "Amreli",
+                        "Babra",
+                        "Bagasara",
+                        "Dhari",
+                        "Jafrabad",
+                        "Kunkavav Vadia",
+                        "Khambha",
+                        "Lathi",
+                        "Lilia",
+                        "Rajula",
+                        "Savarkundla"
+                    ]
+                },
+                {
+                    "name": "Botad",
+                    "taluks": [
+                        "Barwala",
+                        "Botad",
+                        "Gadhada",
+                        "Ranpur"
+                    ]
+                },
+                {
+                    "name": "Porbandar",
+                    "taluks": [
+                        "Kutiyana",
+                        "Porbandar",
+                        "Ranavav"
+                    ]
+                },
+                {
+                    "name": "Junagadh",
+                    "taluks": [
+                        "Bhesan",
+                        "Junagadh",
+                        "Keshod",
+                        "Maliya",
+                        "Manavadar",
+                        "Mangrol",
+                        "Mend\r\n\r\narda",
+                        "Talala",
+                        "Una",
+                        "Vanthali",
+                        "Veraval",
+                        "Visavadar"
+                    ]
+                },
+                {
+                    "name": "Gir Somnath",
+                    "taluks": [
+                        "Kodinar",
+                        "Prabhas Patan",
+                        "Sutrapada",
+                        "Talala",
+                        "Una",
+                        "Veraval"
+                    ]
+                },
+                {
+                    "name": "Devbhumi Dwarka",
+                    "taluks": [
+                        "Bhanvad",
+                        "Dwarka",
+                        "Jamjodhpur",
+                        "Kalyanpur",
+                        "Khambhalia",
+                        "Okha"
+                    ]
+                },
+                {
+                    "name": "Jamnagar",
+                    "taluks": [
+                        "Dhrol",
+                        "Jamnagar",
+                        "Jamjodhpur",
+                        "Jodiya",
+                        "Kalavad",
+                        "Khambhalia",
+                        "Lalpur"
+                    ]
+                },
+                {
+                    "name": "Morbi",
+                    "taluks": [
+                        "Halvad",
+                        "Maliya",
+                        "Morbi",
+                        "Tankara",
+                        "Wankaner"
+                    ]
+                },
+                {
+                    "name": "Surendranagar",
+                    "taluks": [
+                        "Chuda",
+                        "Dasada",
+                        "Dhrangadhra",
+                        "Lakhtar",
+                        "Limbdi",
+                        "Muli",
+                        "Patdi",
+                        "Sayla",
+                        "Thangadh",
+                        "Wadhwan"
+                    ]
+                },
+                {
+                    "name": "Kutch",
+                    "taluks": [
+                        "Abdasa",
+                        "Anjar",
+                        "Bhachau",
+                        "Bhuj",
+                        "Gandhidham",
+                        "Lakhpat",
+                        "Mandvi",
+                        "Mundra",
+                        "Nakhatrana",
+                        "Rapar"
+                    ]
+                },
+                {
+                    "name": "Panchmahal",
+                    "taluks": [
+                        "Godhra",
+                        "Ghoghamba",
+                        "Halol",
+                        "Jambughoda",
+                        "Kalol",
+                        "Lunawada",
+                        "Morwa",
+                        "Santrampur",
+                        "Shahera"
+                    ]
+                },
+                {
+                    "name": "Chhota Udepur",
+                    "taluks": [
+                        "Bodeli",
+                        "Chhota Udepur",
+                        "Jetpur Pavi",
+                        "Kavant",
+                        "Nasvadi",
+                        "Sankheda"
+                    ]
+                },
+                {
+                    "name": "Narmada",
+                    "taluks": [
+                        "Dediapada",
+                        "Garudeshwar",
+                        "Nandod",
+                        "Sagbara",
+                        "Tilakwada"
+                    ]
+                },
+                {
+                    "name": "Bharuch",
+                    "taluks": [
+                        "Amod",
+                        "Ankleshwar",
+                        "Bharuch",
+                        "Hansot",
+                        "Jambusar",
+                        "Jhagadia",
+                        "Netrang",
+                        "Vagra",
+                        "Valia"
+                    ]
+                },
+                {
+                    "name": "Dahod",
+                    "taluks": [
+                        "Dahod",
+                        "Devgadbaria",
+                        "Dhanpur",
+                        "Fatepura",
+                        "Garbada",
+                        "Jhalod",
+                        "Limkheda",
+                        "Sanjeli",
+                        "Singvad"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Rajasthan",
+            "code": "RJ",
+            "districts": [
+                {
+                    "name": "Jaipur",
+                    "taluks": [
+                        "Amber",
+                        "Bassi",
+                        "Chaksu",
+                        "Chomu",
+                        "Jamwa Ramgarh",
+                        "Jhotwara",
+                        "Kotputli",
+                        "Phagi",
+                        "Phulera",
+                        "Sanganer",
+                        "Shahpura",
+                        "Viratnagar"
+                    ]
+                },
+                {
+                    "name": "Jodhpur",
+                    "taluks": [
+                        "Balesar",
+                        "Bhopalgarh",
+                        "Bilara",
+                        "Jodhpur",
+                        "Luni",
+                        "Osian",
+                        "Phalodi",
+                        "Shergarh"
+                    ]
+                },
+                {
+                    "name": "Udaipur",
+                    "taluks": [
+                        "Badgaon",
+                        "Bhinder",
+                        "Gogunda",
+                        "Jhadol",
+                        "Kherwara",
+                        "Kotra",
+                        "Lasadiya",
+                        "Mavli",
+                        "Rishabdeo",
+                        "Salumbar",
+                        "Sarada",
+                        "Semari",
+                        "Vallabhnagar"
+                    ]
+                },
+                {
+                    "name": "Kota",
+                    "taluks": [
+                        "Digod",
+                        "Itawa",
+                        "Kota",
+                        "Ladpura",
+                        "Pipalda",
+                        "Ramganj Mandi",
+                        "Sangod",
+                        "Sultanpur"
+                    ]
+                },
+                {
+                    "name": "Bikaner",
+                    "taluks": [
+                        "Bikaner",
+                        "Chhatargarh",
+                        "Dungargarh",
+                        "Khajuwala",
+                        "Kolayat",
+                        "Lunkaransar",
+                        "Nokha",
+                        "Poogal"
+                    ]
+                },
+                {
+                    "name": "Ajmer",
+                    "taluks": [
+                        "Ajmer",
+                        "Beawar",
+                        "Kekri",
+                        "Kishangarh",
+                        "Masuda",
+                        "Nasirabad",
+                        "Pisangan",
+                        "Pushkar",
+                        "Sarwar",
+                        "Srinagar"
+                    ]
+                },
+                {
+                    "name": "Alwar",
+                    "taluks": [
+                        "Alwar",
+                        "Bansur",
+                        "Behror",
+                        "Kathumar",
+                        "Kishan Garh Bas",
+                        "Laxmangarh",
+                        "Malakhera",
+                        "Mandawar",
+                        "Mundawar",
+                        "Neemrana",
+                        "Rajgarh",
+                        "Ramgarh",
+                        "Thanagazi",
+                        "Tijara"
+                    ]
+                },
+                {
+                    "name": "Bharatpur",
+                    "taluks": [
+                        "Bayana",
+                        "Bharatpur",
+                        "Deeg",
+                        "Kaman",
+                        "Kumher",
+                        "Nagar",
+                        "Nadbai",
+                        "Rupbas",
+                        "Weir"
+                    ]
+                },
+                {
+                    "name": "Dausa",
+                    "taluks": [
+                        "Bandikui",
+                        "Baswa",
+                        "Dausa",
+                        "Lalsot",
+                        "Lawan",
+                        "Mahwa",
+                        "Mandal",
+                        "Nangal Rajawatan",
+                        "Sikrai"
+                    ]
+                },
+                {
+                    "name": "Dholpur",
+                    "taluks": [
+                        "Bari",
+                        "Baseri",
+                        "Dholpur",
+                        "Rajakhera",
+                        "Saipau"
+                    ]
+                },
+                {
+                    "name": "Karauli",
+                    "taluks": [
+                        "Hindaun",
+                        "Karauli",
+                        "Mandrayal",
+                        "Nadoti",
+                        "Sapotra",
+                        "Todabhim"
+                    ]
+                },
+                {
+                    "name": "Sawai Madhopur",
+                    "taluks": [
+                        "Bamanwas",
+                        "Bonli",
+                        "Chauth Ka Barwara",
+                        "Gangapur City",
+                        "Khandar",
+                        "Malarna Doongar",
+                        "Sawai Madhopur",
+                        "Wazirpur"
+                    ]
+                },
+                {
+                    "name": "Tonk",
+                    "taluks": [
+                        "Deoli",
+                        "Malpura",
+                        "Newai",
+                        "Peeplu",
+                        "Tonk",
+                        "Todaraisingh",
+                        "Uniara"
+                    ]
+                },
+                {
+                    "name": "Bundi",
+                    "taluks": [
+                        "Bundi",
+                        "Hindoli",
+                        "Indergarh",
+                        "Kapren",
+                        "Keshoraipatan",
+                        "Nainwa"
+                    ]
+                },
+                {
+                    "name": "Bhilwara",
+                    "taluks": [
+                        "Asind",
+                        "Banera",
+                        "Bheema",
+                        "Bhilwara",
+                        "Bijolia",
+                        "Gangapur",
+                        "Hurda",
+                        "Jahazpur",
+                        "Kotri",
+                        "Mandal",
+                        "Mandalgarh",
+                        "Raipur",
+                        "Sahara",
+                        "Shahpura"
+                    ]
+                },
+                {
+                    "name": "Chittorgarh",
+                    "taluks": [
+                        "Bari Sadri",
+                        "Begun",
+                        "Bhadesar",
+                        "Chittorgarh",
+                        "Dungla",
+                        "Gangrar",
+                        "Kapasan",
+                        "Nimbahera",
+                        "Pratapgarh",
+                        "Rashmi",
+                        "Rawatbhata"
+                    ]
+                },
+                {
+                    "name": "Rajsamand",
+                    "taluks": [
+                        "Amet",
+                        "Bhim",
+                        "Deogarh",
+                        "Kumbhalgarh",
+                        "Nathdwara",
+                        "Rajsamand",
+                        "Railmagra"
+                    ]
+                },
+                {
+                    "name": "Dungarpur",
+                    "taluks": [
+                        "Aspur",
+                        "Bichhiwara",
+                        "Dungarpur",
+                        "Sag wara",
+                        "Simalwara"
+                    ]
+                },
+                {
+                    "name": "Banswara",
+                    "taluks": [
+                        "Bagidora",
+                        "Banswara",
+                        "Ghatol",
+                        "Gangartalai",
+                        "Kushalgarh",
+                        "Sajjangarh"
+                    ]
+                },
+                {
+                    "name": "Churu",
+                    "taluks": [
+                        "Bidasar",
+                        "Churu",
+                        "Rajgarh",
+                        "Ratangarh",
+                        "Sardarshahar",
+                        "Sujangarh",
+                        "Taranagar"
+                    ]
+                },
+                {
+                    "name": "Ganganagar",
+                    "taluks": [
+                        "Anupgarh",
+                        "Gharsana",
+                        "Karanpur",
+                        "Padampur",
+                        "Raisinghnagar",
+                        "Sadulshahar",
+                        "Sriganganagar",
+                        "Suratgarh",
+                        "Vijay Nagar"
+                    ]
+                },
+                {
+                    "name": "Hanumangarh",
+                    "taluks": [
+                        "Bhadra",
+                        "Hanumangarh",
+                        "Nohar",
+                        "Pilibanga",
+                        "Rawatsar",
+                        "Sangaria",
+                        "Tibi"
+                    ]
+                },
+                {
+                    "name": "Jhalawar",
+                    "taluks": [
+                        "Aklera",
+                        "Bhawani Mandi",
+                        "Dag",
+                        "Gangdhar",
+                        "Jhalarapatan",
+                        "Jhalrapatan",
+                        "Khanpur",
+                        "Manoharthana",
+                        "Pirawa"
+                    ]
+                },
+                {
+                    "name": "Jhunjhunu",
+                    "taluks": [
+                        "Buhana",
+                        "Chirawa",
+                        "Jhunjhunu",
+                        "Khetri",
+                        "Nawalgarh",
+                        "Pilani",
+                        "Surajgarh",
+                        "Udaipurwati"
+                    ]
+                },
+                {
+                    "name": "Sikar",
+                    "taluks": [
+                        "Danta Ramgarh",
+                        "Dhod",
+                        "Fatehpur",
+                        "Khandela",
+                        "Lachhmangarh",
+                        "Neem Ka Thana",
+                        "Palsana",
+                        "Ramgarh",
+                        "Reengus",
+                        "Sikar",
+                        "Sri Madhopur"
+                    ]
+                },
+                {
+                    "name": "Nagaur",
+                    "taluks": [
+                        "Degana",
+                        "Didwana",
+                        "Jayal",
+                        "Khinwsar",
+                        "Kuchaman City",
+                        "Ladnun",
+                        "Makrana",
+                        "Merta",
+                        "Mundwa",
+                        "Nagaur",
+                        "Nawan",
+                        "Parbatsar",
+                        "Riyan"
+                    ]
+                },
+                {
+                    "name": "Pali",
+                    "taluks": [
+                        "Bali",
+                        "Desuri",
+                        "Jaitaran",
+                        "Marwar Junction",
+                        "Pali",
+                        "Rani",
+                        "Raipur",
+                        "Rohat",
+                        "Sojat",
+                        "Sumerpur"
+                    ]
+                },
+                {
+                    "name": "Barmer",
+                    "taluks": [
+                        "Baytoo",
+                        "Barmer",
+                        "Balotra",
+                        "Chohtan",
+                        "Dhorimanna",
+                        "Gida",
+                        "Gudamalani",
+                        "Pachpadra",
+                        "Ramsar",
+                        "Samdari",
+                        "Sheo",
+                        "Siwana"
+                    ]
+                },
+                {
+                    "name": "Jalor",
+                    "taluks": [
+                        "Ahore",
+                        "Bhinmal",
+                        "Jaswantpura",
+                        "Jalor",
+                        "Raniwara",
+                        "Sanchore"
+                    ]
+                },
+                {
+                    "name": "Sirohi",
+                    "taluks": [
+                        "Abu Road",
+                        "Pindwara",
+                        "Reodar",
+                        "Sheoganj",
+                        "Sirohi"
+                    ]
+                },
+                {
+                    "name": "Baran",
+                    "taluks": [
+                        "Antah",
+                        "Atru",
+                        "Baran",
+                        "Chhabra",
+                        "Chhipabarod",
+                        "Kelwara",
+                        "Kishanganj",
+                        "Mangrol",
+                        "Shahbad"
+                    ]
+                },
+                {
+                    "name": "Kota",
+                    "taluks": [
+                        "Digod",
+                        "Itawa",
+                        "Kota",
+                        "Ladpura",
+                        "Pipalda",
+                        "Ramganj Mandi",
+                        "Sangod",
+                        "Sultanpur"
+                    ]
+                },
+                {
+                    "name": "Baran",
+                    "taluks": [
+                        "Antah",
+                        "Atru",
+                        "Baran",
+                        "Chhabra",
+                        "Chhipabarod",
+                        "Kelwara",
+                        "Kishanganj",
+                        "Mangrol",
+                        "Shahbad"
+                    ]
+                },
+                {
+                    "name": "Pratapgarh",
+                    "taluks": [
+                        "Arnod",
+                        "Chhoti Sadri",
+                        "Dhariawad",
+                        "Peepalkhunt",
+                        "Pratapgarh"
+                    ]
+                },
+                {
+                    "name": "Jodhpur Rural",
+                    "taluks": [
+                        "Balesar",
+                        "Bhopalgarh",
+                        "Bilara",
+                        "Jodhpur",
+                        "Luni",
+                        "Osian",
+                        "Phalodi",
+                        "Shergarh"
+                    ]
+                },
+                {
+                    "name": "Beawar",
+                    "taluks": [
+                        "Beawar",
+                        "Masuda",
+                        "Pisangan"
+                    ]
+                },
+                {
+                    "name": "Didwana-Kuchaman",
+                    "taluks": [
+                        "Didwana",
+                        "Kuchaman City",
+                        "Nawa"
+                    ]
+                },
+                {
+                    "name": "Dudu",
+                    "taluks": [
+                        "Dudu",
+                        "Mauzamabad"
+                    ]
+                },
+                {
+                    "name": "Kekri",
+                    "taluks": [
+                        "Kekri",
+                        "Sarwar"
+                    ]
+                },
+                {
+                    "name": "Kotputli-Behror",
+                    "taluks": [
+                        "Behror",
+                        "Kotputli",
+                        "Tijara"
+                    ]
+                },
+                {
+                    "name": "Anupgarh",
+                    "taluks": [
+                        "Anupgarh",
+                        "Gharsana"
+                    ]
+                },
+                {
+                    "name": "Balotara",
+                    "taluks": [
+                        "Balotara"
+                    ]
+                },
+                {
+                    "name": "Deeg",
+                    "taluks": [
+                        "Deeg",
+                        "Nagar"
+                    ]
+                },
+                {
+                    "name": "Deedwana-Kuchaman",
+                    "taluks": [
+                        "Didwana",
+                        "Kuchaman City"
+                    ]
+                },
+                {
+                    "name": "Gangapur City",
+                    "taluks": [
+                        "Gangapur City",
+                        "Todabhim"
+                    ]
+                },
+                {
+                    "name": "Jaipur Rural",
+                    "taluks": [
+                        "Amber",
+                        "Bassi",
+                        "Chaksu"
+                    ]
+                },
+                {
+                    "name": "Khairthal-Tijara",
+                    "taluks": [
+                        "Khairthal",
+                        "Tijara"
+                    ]
+                },
+                {
+                    "name": "Kotputli-Behror",
+                    "taluks": [
+                        "Behror",
+                        "Kotputli"
+                    ]
+                },
+                {
+                    "name": "Phalodi",
+                    "taluks": [
+                        "Lohawat",
+                        "Phalodi"
+                    ]
+                },
+                {
+                    "name": "Salumbar",
+                    "taluks": [
+                        "Jhadol",
+                        "Kotra",
+                        "Lasadiya",
+                        "Salumbar"
+                    ]
+                },
+                {
+                    "name": "Sanchore",
+                    "taluks": [
+                        "Raniwara",
+                        "Sanchore"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Uttar Pradesh",
+            "code": "UP",
+            "districts": [
+                {
+                    "name": "Lucknow",
+                    "taluks": [
+                        "Bakshi Ka Talab",
+                        "Chinhat",
+                        "Lucknow",
+                        "Malihabad",
+                        "Mohanlalganj",
+                        "Sarojini Nagar"
+                    ]
+                },
+                {
+                    "name": "Kanpur Nagar",
+                    "taluks": [
+                        "Kanpur Nagar"
+                    ]
+                },
+                {
+                    "name": "Varanasi",
+                    "taluks": [
+                        "Pindra",
+                        "Varanasi"
+                    ]
+                },
+                {
+                    "name": "Agra",
+                    "taluks": [
+                        "Agra",
+                        "Fatehabad",
+                        "Kheragarh",
+                        "Kiraoli"
+                    ]
+                },
+                {
+                    "name": "Prayagraj",
+                    "taluks": [
+                        "Bara",
+                        "Handia",
+                        "Karchhana",
+                        "Koraon",
+                        "Meja",
+                        "Phulpur",
+                        "Sadar",
+                        "Soraon"
+                    ]
+                },
+                {
+                    "name": "Noida",
+                    "taluks": [
+                        "Dadri",
+                        "Jewar",
+                        "Noida"
+                    ]
+                },
+                {
+                    "name": "Ghaziabad",
+                    "taluks": [
+                        "Ghaziabad",
+                        "Hapur",
+                        "Modi Nagar"
+                    ]
+                },
+                {
+                    "name": "Meerut",
+                    "taluks": [
+                        "Meerut",
+                        "Mawana",
+                        "Sardhana"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Madhya Pradesh",
+            "code": "MP",
+            "districts": [
+                {
+                    "name": "Indore",
+                    "taluks": [
+                        "Depalpur",
+                        "Indore",
+                        "Mhow",
+                        "Sanwer"
+                    ]
+                },
+                {
+                    "name": "Bhopal",
+                    "taluks": [
+                        "Berasia",
+                        "Huzur"
+                    ]
+                },
+                {
+                    "name": "Jabalpur",
+                    "taluks": [
+                        "Jabalpur",
+                        "Kundam",
+                        "Patan",
+                        "Sihora"
+                    ]
+                },
+                {
+                    "name": "Gwalior",
+                    "taluks": [
+                        "Bhitarwar",
+                        "Dabra",
+                        "Ghatigaon",
+                        "Gwalior"
+                    ]
+                },
+                {
+                    "name": "Ujjain",
+                    "taluks": [
+                        "Badnagar",
+                        "Khachrod",
+                        "Mahidpur",
+                        "Nagda",
+                        "Tarana",
+                        "Ujjain"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Kerala",
+            "code": "KL",
+            "districts": [
+                {
+                    "name": "Thiruvananthapuram",
+                    "taluks": [
+                        "Chirayinkeezhu",
+                        "Nedumangad",
+                        "Neyyattinkara",
+                        "Thiruvananthapuram"
+                    ]
+                },
+                {
+                    "name": "Ernakulam",
+                    "taluks": [
+                        "Aluva",
+                        "Kanayannur",
+                        "Kochi",
+                        "Kothamangalam",
+                        "Kunnathunad",
+                        "Muvattupuzha",
+                        "Paravur"
+                    ]
+                },
+                {
+                    "name": "Kozhikode",
+                    "taluks": [
+                        "Kozhikode",
+                        "Kunnamangalam",
+                        "Thamarassery",
+                        "Vadakara"
+                    ]
+                },
+                {
+                    "name": "Thrissur",
+                    "taluks": [
+                        "Chalakudy",
+                        "Chavakkad",
+                        "Irinjalakuda",
+                        "Kodungallur",
+                        "Kunnamkulam",
+                        "Mukundapuram",
+                        "Talappilly",
+                        "Thrissur"
+                    ]
+                },
+                {
+                    "name": "Kollam",
+                    "taluks": [
+                        "Karunagappally",
+                        "Kollam",
+                        "Kottarakkara",
+                        "Kunnathur",
+                        "Punalur"
+                    ]
+                },
+                {
+                    "name": "Palakkad",
+                    "taluks": [
+                        "Alathur",
+                        "Chittur",
+                        "Mannarkkad",
+                        "Ottappalam",
+                        "Palakkad",
+                        "Pattambi"
+                    ]
+                },
+                {
+                    "name": "Malappuram",
+                    "taluks": [
+                        "Eranad",
+                        "Kondotty",
+                        "Manjeri",
+                        "Nilambur",
+                        "Perinthalmanna",
+                        "Ponnani",
+                        "Tirur",
+                        "Tirurangadi"
+                    ]
+                },
+                {
+                    "name": "Kannur",
+                    "taluks": [
+                        "Iritty",
+                        "Kannur",
+                        "Payyannur",
+                        "Taliparamba",
+                        "Thalassery"
+                    ]
+                },
+                {
+                    "name": "Kasaragod",
+                    "taluks": [
+                        "Hosdurg",
+                        "Kasaragod",
+                        "Vellarikundu"
+                    ]
+                },
+                {
+                    "name": "Wayanad",
+                    "taluks": [
+                        "Mananthavady",
+                        "Sulthan Bathery",
+                        "Vythiri"
+                    ]
+                },
+                {
+                    "name": "Alappuzha",
+                    "taluks": [
+                        "Ambalappuzha",
+                        "Chengannur",
+                        "Cherthala",
+                        "Karthikapally",
+                        "Kuttanad",
+                        "Mavelikkara"
+                    ]
+                },
+                {
+                    "name": "Kottayam",
+                    "taluks": [
+                        "Changanassery",
+                        "Kanjirappally",
+                        "Kottayam",
+                        "Meenachil",
+                        "Vaikom"
+                    ]
+                },
+                {
+                    "name": "Idukki",
+                    "taluks": [
+                        "Devikulam",
+                        "Peerumedu",
+                        "Thodupuzha",
+                        "Udumbanchola"
+                    ]
+                },
+                {
+                    "name": "Pathanamthitta",
+                    "taluks": [
+                        "Adoor",
+                        "Kozhencherry",
+                        "Konni",
+                        "Mallappally",
+                        "Ranni",
+                        "Thiruvalla"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "West Bengal",
+            "code": "WB",
+            "districts": [
+                {
+                    "name": "Kolkata",
+                    "taluks": [
+                        "Kolkata"
+                    ]
+                },
+                {
+                    "name": "North 24 Parganas",
+                    "taluks": [
+                        "Barasat",
+                        "Basirhat",
+                        "Deganga",
+                        "Habra"
+                    ]
+                },
+                {
+                    "name": "South 24 Parganas",
+                    "taluks": [
+                        "Alipore",
+                        "Baruipur",
+                        "Canning",
+                        "Diamond Harbour",
+                        "Falta",
+                        "Kakdwip",
+                        "Kultali",
+                        "Magrahat"
+                    ]
+                },
+                {
+                    "name": "Howrah",
+                    "taluks": [
+                        "Bally",
+                        "Domjur",
+                        "Howrah",
+                        "Panchla",
+                        "Sankrail",
+                        "Uluberia"
+                    ]
+                },
+                {
+                    "name": "Hooghly",
+                    "taluks": [
+                        "Arambagh",
+                        "Chanditala",
+                        "Chinsurah",
+                        "Dhaniakhali",
+                        "Haripal",
+                        "Hooghly",
+                        "Khanakul",
+                        "Pandua",
+                        "Pursurah",
+                        "Serampore",
+                        "Tarakeswar"
+                    ]
+                },
+                {
+                    "name": "Darjeeling",
+                    "taluks": [
+                        "Darjeeling",
+                        "Kalimpong",
+                        "Kurseong",
+                        "Mirik",
+                        "Siliguri"
+                    ]
+                },
+                {
+                    "name": "Jalpaiguri",
+                    "taluks": [
+                        "Alipurduar",
+                        "Dhupguri",
+                        "Jalpaiguri",
+                        "Maynaguri",
+                        "Nagrakata"
+                    ]
+                },
+                {
+                    "name": "Alipurduar",
+                    "taluks": [
+                        "Alipurduar",
+                        "Falakata",
+                        "Kalchini",
+                        "Kumargram"
+                    ]
+                },
+                {
+                    "name": "Cooch Behar",
+                    "taluks": [
+                        "Cooch Behar",
+                        "Dinhata",
+                        "Mathabhanga",
+                        "Mekhliganj",
+                        "Tufanganj"
+                    ]
+                },
+                {
+                    "name": "Uttar Dinajpur",
+                    "taluks": [
+                        "Chopra",
+                        "Goalpokhar",
+                        "Hemtabad",
+                        "Islampur",
+                        "Karandighi",
+                        "Raiganj"
+                    ]
+                },
+                {
+                    "name": "Dakshin Dinajpur",
+                    "taluks": [
+                        "Balurghat",
+                        "Bansihari",
+                        "Gangarampur",
+                        "Harirampur",
+                        "Kumarganj",
+                        "Tapan"
+                    ]
+                },
+                {
+                    "name": "Malda",
+                    "taluks": [
+                        "Bamangola",
+                        "English Bazar",
+                        "Gazole",
+                        "Habibpur",
+                        "Kaliachak",
+                        "Manikchak",
+                        "Old Malda",
+                        "Ratua"
+                    ]
+                },
+                {
+                    "name": "Murshidabad",
+                    "taluks": [
+                        "Berhampore",
+                        "Bharatpur",
+                        "Beldanga",
+                        "Burwan",
+                        "Domkal",
+                        "Hariharpara",
+                        "Jalangi",
+                        "Kandi",
+                        "Khargram",
+                        "Lalgola",
+                        "Murshidabad",
+                        "Nabagram",
+                        "Nawda",
+                        "Raghunathganj",
+                        "Raninagar",
+                        "Samserganj",
+                        "Suti"
+                    ]
+                },
+                {
+                    "name": "Nadia",
+                    "taluks": [
+                        "Chapra",
+                        "Haringhata",
+                        "Kaliganj",
+                        "Karimpur",
+                        "Krishnanagar",
+                        "Nakashipara",
+                        "Nabadwip",
+                        "Ranaghat",
+                        "Tehatta"
+                    ]
+                },
+                {
+                    "name": "Purba Bardhaman",
+                    "taluks": [
+                        "Bardhaman",
+                        "Bhatar",
+                        "Kalna",
+                        "Katwa",
+                        "Memari",
+                        "Mongalkot",
+                        "Purbasthali",
+                        "Raina"
+                    ]
+                },
+                {
+                    "name": "Paschim Bardhaman",
+                    "taluks": [
+                        "Asansol",
+                        "Durgapur",
+                        "Faridpur-Durgapur",
+                        "Jamuria",
+                        "Kanksa",
+                        "Ondal",
+                        "Pandabeswar",
+                        "Raniganj"
+                    ]
+                },
+                {
+                    "name": "Birbhum",
+                    "taluks": [
+                        "Bolpur",
+                        "Dubrajpur",
+                        "Labpur",
+                        "Mayureswar",
+                        "Nanoor",
+                        "Rampurhat",
+                        "Suri"
+                    ]
+                },
+                {
+                    "name": "Bankura",
+                    "taluks": [
+                        "Bankura",
+                        "Barjora",
+                        "Bishnupur",
+                        "Chhatna",
+                        "Gangajalghati",
+                        "Indpur",
+                        "Khatra",
+                        "Onda",
+                        "Patrasayer",
+                        "Raipur",
+                        "Ranibandh",
+                        "Saltora",
+                        "Sarenga",
+                        "Simlapal",
+                        "Sonamukhi",
+                        "Taldangra"
+                    ]
+                },
+                {
+                    "name": "Purulia",
+                    "taluks": [
+                        "Arsha",
+                        "Barabazar",
+                        "Bundwan",
+                        "Hura",
+                        "Jaipur",
+                        "Jhalda",
+                        "Kashipur",
+                        "Manbazar",
+                        "Para",
+                        "Purulia",
+                        "Raghunathpur",
+                        "Santuri"
+                    ]
+                },
+                {
+                    "name": "Paschim Medinipur",
+                    "taluks": [
+                        "Binpur",
+                        "Chandrakona",
+                        "Daspur",
+                        "Debra",
+                        "Garhbeta",
+                        "Ghatal",
+                        "Gopiballavpur",
+                        "Jhargram",
+                        "Keshiary",
+                        "Kharagpur",
+                        "Medinipur",
+                        "Mohanpur",
+                        "Nayagram",
+                        "Pingla",
+                        "Salboni",
+                        "Sankrail"
+                    ]
+                },
+                {
+                    "name": "Purba Medinipur",
+                    "taluks": [
+                        "Bhagabanpur",
+                        "Chandipur",
+                        "Contai",
+                        "Egra",
+                        "Haldia",
+                        "Khejuri",
+                        "Mahishadal",
+                        "Moyna",
+                        "Nandigram",
+                        "Nandakumar",
+                        "Panskura",
+                        "Patashpur",
+                        "Ramnagar",
+                        "Sutahata",
+                        "Tamluk"
+                    ]
+                },
+                {
+                    "name": "Jhargram",
+                    "taluks": [
+                        "Binpur",
+                        "Gopiballavpur",
+                        "Jhargram",
+                        "Jamboni",
+                        "Nayagram",
+                        "Sankrail"
+                    ]
+                },
+                {
+                    "name": "Kalimpong",
+                    "taluks": [
+                        "Gorubathan",
+                        "Kalimpong",
+                        "Pedong"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Bihar",
+            "code": "BR",
+            "districts": [
+                {
+                    "name": "Patna",
+                    "taluks": [
+                        "Barh",
+                        "Bikram",
+                        "Danapur",
+                        "Fatuha",
+                        "Khushrupur",
+                        "Maner",
+                        "Masaurhi",
+                        "Naubatpur",
+                        "Paliganj",
+                        "Patna City",
+                        "Patna Sadar",
+                        "Phulwari",
+                        "Punpun",
+                        "Sampatchak"
+                    ]
+                },
+                {
+                    "name": "Gaya",
+                    "taluks": [
+                        "Atri",
+                        "Bankey Bazar",
+                        "Barachatti",
+                        "Belaganj",
+                        "Bodh Gaya",
+                        "Dobhi",
+                        "Dumaria",
+                        "Fatehpur",
+                        "Gaya Town",
+                        "Guraru",
+                        "Gurua",
+                        "Imamganj",
+                        "Khizersarai",
+                        "Konch",
+                        "Manpur",
+                        "Mohanpur",
+                        "Muhra",
+                        "Paraiya",
+                        "Sherghati",
+                        "Tankuppa",
+                        "Tikari",
+                        "Wazirganj"
+                    ]
+                },
+                {
+                    "name": "Muzaffarpur",
+                    "taluks": [
+                        "Aurai",
+                        "Bandra",
+                        "Bochaha",
+                        "Gaighat",
+                        "Kanti",
+                        "Kurhani",
+                        "Marwan",
+                        "Minapur",
+                        "Mushahari",
+                        "Muzaffarpur",
+                        "Paroo",
+                        "Sahebganj",
+                        "Sakra",
+                        "Saraiya"
+                    ]
+                },
+                {
+                    "name": "Bhagalpur",
+                    "taluks": [
+                        "Bihpur",
+                        "Gopalpur",
+                        "Goradih",
+                        "Jagdishpur",
+                        "Kahalgaon",
+                        "Narayanpur",
+                        "Nathnagar",
+                        "Naugachia",
+                        "Pirpainti",
+                        "Rangrachowk",
+                        "Sabour",
+                        "Sanhaula",
+                        "Shahkund",
+                        "Sultanganj"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Odisha",
+            "code": "OR",
+            "districts": [
+                {
+                    "name": "Bhubaneswar",
+                    "taluks": [
+                        "Bhubaneswar"
+                    ]
+                },
+                {
+                    "name": "Cuttack",
+                    "taluks": [
+                        "Athgarh",
+                        "Badamba",
+                        "Banki",
+                        "Baramba",
+                        "Cuttack Sadar",
+                        "Dampara",
+                        "Kantapada",
+                        "Mahanga",
+                        "Narasinghpur",
+                        "Niali",
+                        "Salipur",
+                        "Tangi-Choudwar",
+                        "Tigiria"
+                    ]
+                },
+                {
+                    "name": "Puri",
+                    "taluks": [
+                        "Brahmagiri",
+                        "Delang",
+                        "Gop",
+                        "Kakatpur",
+                        "Nimapara",
+                        "Puri Sadar",
+                        "Satyabadi"
+                    ]
+                },
+                {
+                    "name": "Berhampur",
+                    "taluks": [
+                        "Aska",
+                        "Berhampur",
+                        "Chikiti",
+                        "Digapahandi",
+                        "Hinjilicut",
+                        "Khalikote",
+                        "Polasara",
+                        "Purushottampur",
+                        "Rambha",
+                        "Rangeilunda",
+                        "Sorada"
+                    ]
+                },
+                {
+                    "name": "Rourkela",
+                    "taluks": [
+                        "Bisra",
+                        "Brajarajnagar",
+                        "Kuarmunda",
+                        "Lahunipara",
+                        "Nuagaon",
+                        "Panposh",
+                        "Rajgangpur",
+                        "Raiboga",
+                        "Subdega",
+                        "Sundargarh"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Haryana",
+            "code": "HR",
+            "districts": [
+                {
+                    "name": "Faridabad",
+                    "taluks": [
+                        "Ballabgarh",
+                        "Faridabad"
+                    ]
+                },
+                {
+                    "name": "Gurgaon",
+                    "taluks": [
+                        "Gurgaon",
+                        "Pataudi",
+                        "Sohna"
+                    ]
+                },
+                {
+                    "name": "Hisar",
+                    "taluks": [
+                        "Adampur",
+                        "Agroha",
+                        "Barwala",
+                        "Hansi",
+                        "Hisar",
+                        "Narnaund",
+                        "Uklana"
+                    ]
+                },
+                {
+                    "name": "Rohtak",
+                    "taluks": [
+                        "Kalanaur",
+                        "Meham",
+                        "Rohtak",
+                        "Sampla"
+                    ]
+                },
+                {
+                    "name": "Panipat",
+                    "taluks": [
+                        "Israna",
+                        "Panipat",
+                        "Samalkha"
+                    ]
+                },
+                {
+                    "name": "Ambala",
+                    "taluks": [
+                        "Ambala",
+                        "Barara",
+                        "Naraingarh",
+                        "Shahzadpur"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Punjab",
+            "code": "PB",
+            "districts": [
+                {
+                    "name": "Ludhiana",
+                    "taluks": [
+                        "Jagraon",
+                        "Khanna",
+                        "Ludhiana East",
+                        "Ludhiana West",
+                        "Payal",
+                        "Raikot",
+                        "Samrala"
+                    ]
+                },
+                {
+                    "name": "Amritsar",
+                    "taluks": [
+                        "Ajnala",
+                        "Amritsar-I",
+                        "Amritsar-II",
+                        "Attari",
+                        "Majitha",
+                        "Rayya",
+                        "Tarn Taran"
+                    ]
+                },
+                {
+                    "name": "Jalandhar",
+                    "taluks": [
+                        "Jalandhar East",
+                        "Jalandhar North",
+                        "Jalandhar West",
+                        "Nakodar",
+                        "Phillaur",
+                        "Shahkot"
+                    ]
+                },
+                {
+                    "name": "Patiala",
+                    "taluks": [
+                        "Patiala",
+                        "Rajpura",
+                        "Samana",
+                        "Patran"
+                    ]
+                },
+                {
+                    "name": "Bathinda",
+                    "taluks": [
+                        "Bathinda",
+                        "Maur",
+                        "Rampura Phul",
+                        "Talwandi Sabo"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Delhi",
+            "code": "DL",
+            "districts": [
+                {
+                    "name": "Central Delhi",
+                    "taluks": [
+                        "Central Delhi"
+                    ]
+                },
+                {
+                    "name": "East Delhi",
+                    "taluks": [
+                        "East Delhi"
+                    ]
+                },
+                {
+                    "name": "New Delhi",
+                    "taluks": [
+                        "New Delhi"
+                    ]
+                },
+                {
+                    "name": "North Delhi",
+                    "taluks": [
+                        "North Delhi"
+                    ]
+                },
+                {
+                    "name": "North East Delhi",
+                    "taluks": [
+                        "North East Delhi"
+                    ]
+                },
+                {
+                    "name": "North West Delhi",
+                    "taluks": [
+                        "North West Delhi"
+                    ]
+                },
+                {
+                    "name": "South Delhi",
+                    "taluks": [
+                        "South Delhi"
+                    ]
+                },
+                {
+                    "name": "South East Delhi",
+                    "taluks": [
+                        "South East Delhi"
+                    ]
+                },
+                {
+                    "name": "South West Delhi",
+                    "taluks": [
+                        "South West Delhi"
+                    ]
+                },
+                {
+                    "name": "West Delhi",
+                    "taluks": [
+                        "West Delhi"
+                    ]
+                },
+                {
+                    "name": "Shahdara",
+                    "taluks": [
+                        "Shahdara"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Uttarakhand",
+            "code": "UK",
+            "districts": [
+                {
+                    "name": "Dehradun",
+                    "taluks": [
+                        "Chakrata",
+                        "Dehradun",
+                        "Doiwala",
+                        "Kalsi",
+                        "Mussoorie",
+                        "Rishikesh",
+                        "Tyuni",
+                        "Vikasnagar"
+                    ]
+                },
+                {
+                    "name": "Haridwar",
+                    "taluks": [
+                        "Bhagwanpur",
+                        "Haridwar",
+                        "Laksar",
+                        "Roorkee"
+                    ]
+                },
+                {
+                    "name": "Nainital",
+                    "taluks": [
+                        "Betalghat",
+                        "Dhari",
+                        "Haldwani",
+                        "Kosyakutauli",
+                        "Nainital",
+                        "Ramnagar"
+                    ]
+                },
+                {
+                    "name": "Udham Singh Nagar",
+                    "taluks": [
+                        "Bajpur",
+                        "Gadarpur",
+                        "Jaspur",
+                        "Kashipur",
+                        "Khatima",
+                        "Kichha",
+                        "Rudrapur",
+                        "Sitarganj"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Himachal Pradesh",
+            "code": "HP",
+            "districts": [
+                {
+                    "name": "Shimla",
+                    "taluks": [
+                        "Chirgaon",
+                        "Chopal",
+                        "Dodra Kwar",
+                        "Jubbal",
+                        "Kharapathar",
+                        "Kumarsain",
+                        "Mashobra",
+                        "Rampur",
+                        "Rohru",
+                        "Shimla Rural",
+                        "Shimla Urban",
+                        "Theog"
+                    ]
+                },
+                {
+                    "name": "Kangra",
+                    "taluks": [
+                        "Baijnath",
+                        "Baroh",
+                        "Dehra",
+                        "Dharamshala",
+                        "Indora",
+                        "Jaisinghpur",
+                        "Jawali",
+                        "Kangra",
+                        "Khundian",
+                        "Lambagaon",
+                        "Multhan",
+                        "Nagrota Bagwan",
+                        "Nurpur",
+                        "Palampur",
+                        "Rakkar",
+                        "Shahpur",
+                        "Sulah",
+                        "Thural"
+                    ]
+                },
+                {
+                    "name": "Kullu",
+                    "taluks": [
+                        "Anni",
+                        "Banjar",
+                        "Kullu",
+                        "Nirmand"
+                    ]
+                },
+                {
+                    "name": "Mandi",
+                    "taluks": [
+                        "Baldwara",
+                        "Chachiot",
+                        "Dharampur",
+                        "Gopalpur",
+                        "Jogindernagar",
+                        "Karsog",
+                        "Mandi",
+                        "Padhar",
+                        "Sarkaghat",
+                        "Sundernagar",
+                        "Thunag"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Jammu and Kashmir",
+            "code": "JK",
+            "districts": [
+                {
+                    "name": "Srinagar",
+                    "taluks": [
+                        "Srinagar North",
+                        "Srinagar South",
+                        "Srinagar East",
+                        "Srinagar West"
+                    ]
+                },
+                {
+                    "name": "Jammu",
+                    "taluks": [
+                        "Akhnoor",
+                        "Bahu",
+                        "Bishnah",
+                        "Jammu",
+                        "R.S. Pura"
+                    ]
+                },
+                {
+                    "name": "Anantnag",
+                    "taluks": [
+                        "Anantnag",
+                        "Bijbehara",
+                        "Dooru",
+                        "Kokernag",
+                        "Pahalgam",
+                        "Shangus"
+                    ]
+                },
+                {
+                    "name": "Baramulla",
+                    "taluks": [
+                        "Baramulla",
+                        "Boniyar",
+                        "Kreeri",
+                        "Pattan",
+                        "Sopore",
+                        "Uri"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Chhattisgarh",
+            "code": "CG",
+            "districts": [
+                {
+                    "name": "Raipur",
+                    "taluks": [
+                        "Abhanpur",
+                        "Arang",
+                        "Baloda Bazar",
+                        "Bhatapara",
+                        "Dharsiwa",
+                        "Kasdol",
+                        "Raipur",
+                        "Simga",
+                        "Tilda"
+                    ]
+                },
+                {
+                    "name": "Bilaspur",
+                    "taluks": [
+                        "Bilha",
+                        "Bilaspur",
+                        "Kota",
+                        "Masturi",
+                        "Takhatpur"
+                    ]
+                },
+                {
+                    "name": "Durg",
+                    "taluks": [
+                        "Balod",
+                        "Dhamdha",
+                        "Durg",
+                        "Gunderdehi",
+                        "Patan"
+                    ]
+                },
+                {
+                    "name": "Bhilai",
+                    "taluks": [
+                        "Bhilai",
+                        "Dalli-Rajhara",
+                        "Dongargarh"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Jharkhand",
+            "code": "JH",
+            "districts": [
+                {
+                    "name": "Ranchi",
+                    "taluks": [
+                        "Angara",
+                        "Burmu",
+                        "Chanho",
+                        "Kanke",
+                        "Mandar",
+                        "Namkum",
+                        "Ormanjhi",
+                        "Ranchi",
+                        "Ratu",
+                        "Silli",
+                        "Sonahatu",
+                        "Tamar"
+                    ]
+                },
+                {
+                    "name": "Jamshedpur",
+                    "taluks": [
+                        "Boram",
+                        "Ghatsila",
+                        "Jamshedpur",
+                        "Musabani",
+                        "Patamda",
+                        "Potka"
+                    ]
+                },
+                {
+                    "name": "Dhanbad",
+                    "taluks": [
+                        "Baghmara",
+                        "Baliapur",
+                        "Dhanbad",
+                        "Govindpur",
+                        "Katras",
+                        "Nirsa",
+                        "Topchanchi",
+                        "Tundi"
+                    ]
+                },
+                {
+                    "name": "Bokaro",
+                    "taluks": [
+                        "Bermo",
+                        "Chas",
+                        "Chandankiyari",
+                        "Gomia",
+                        "Jaridih",
+                        "Nawadih",
+                        "Peterbar"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Assam",
+            "code": "AS",
+            "districts": [
+                {
+                    "name": "Guwahati",
+                    "taluks": [
+                        "Guwahati"
+                    ]
+                },
+                {
+                    "name": "Kamrup Metropolitan",
+                    "taluks": [
+                        "Dispur",
+                        "Guwahati"
+                    ]
+                },
+                {
+                    "name": "Dibrugarh",
+                    "taluks": [
+                        "Chabua",
+                        "Dibrugarh",
+                        "Lahoal",
+                        "Naharkatia",
+                        "Tengakhat",
+                        "Tingkhong"
+                    ]
+                },
+                {
+                    "name": "Jorhat",
+                    "taluks": [
+                        "Jorhat East",
+                        "Jorhat West",
+                        "Majuli",
+                        "Teok",
+                        "Titabor"
+                    ]
+                },
+                {
+                    "name": "Silchar",
+                    "taluks": [
+                        "Lakhipur",
+                        "Silchar",
+                        "Sonai",
+                        "Udharbond"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Goa",
+            "code": "GA",
+            "districts": [
+                {
+                    "name": "North Goa",
+                    "taluks": [
+                        "Bardez",
+                        "Bicholim",
+                        "Pernem",
+                        "Ponda",
+                        "Sattari",
+                        "Tiswadi"
+                    ]
+                },
+                {
+                    "name": "South Goa",
+                    "taluks": [
+                        "Canacona",
+                        "Dharbandora",
+                        "Mormugao",
+                        "Quepem",
+                        "Salcete",
+                        "Sanguem"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Chandigarh",
+            "code": "CH",
+            "districts": [
+                {
+                    "name": "Chandigarh",
+                    "taluks": [
+                        "Chandigarh"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Puducherry",
+            "code": "PY",
+            "districts": [
+                {
+                    "name": "Puducherry",
+                    "taluks": [
+                        "Ariankuppam",
+                        "Ozhukarai",
+                        "Puducherry",
+                        "Villianur"
+                    ]
+                },
+                {
+                    "name": "Karaikal",
+                    "taluks": [
+                        "Karaikal",
+                        "Thirunallar"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Arunachal Pradesh",
+            "code": "AR",
+            "districts": [
+                {
+                    "name": "Itanagar Capital Complex",
+                    "taluks": [
+                        "Itanagar",
+                        "Naharlagun"
+                    ]
+                },
+                {
+                    "name": "Papum Pare",
+                    "taluks": [
+                        "Balijan",
+                        "Doimukh",
+                        "Kimin",
+                        "Mendipathar",
+                        "Sagalee",
+                        "Yupia"
+                    ]
+                },
+                {
+                    "name": "Tawang",
+                    "taluks": [
+                        "Jang",
+                        "Lumla",
+                        "Tawang"
+                    ]
+                },
+                {
+                    "name": "West Kameng",
+                    "taluks": [
+                        "Bhalukpong",
+                        "Dirang",
+                        "Kalaktang",
+                        "Nafra",
+                        "Singchung",
+                        "Thrizino"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Manipur",
+            "code": "MN",
+            "districts": [
+                {
+                    "name": "Imphal East",
+                    "taluks": [
+                        "Imphal East",
+                        "Jiribam",
+                        "Porompat",
+                        "Sawombung"
+                    ]
+                },
+                {
+                    "name": "Imphal West",
+                    "taluks": [
+                        "Imphal West",
+                        "Lamphelpat",
+                        "Patsoi",
+                        "Wangoi"
+                    ]
+                },
+                {
+                    "name": "Thoubal",
+                    "taluks": [
+                        "Lilong",
+                        "Thoubal",
+                        "Yairipok"
+                    ]
+                },
+                {
+                    "name": "Bishnupur",
+                    "taluks": [
+                        "Bishnupur",
+                        "Moirang",
+                        "Nambol"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Meghalaya",
+            "code": "ML",
+            "districts": [
+                {
+                    "name": "East Khasi Hills",
+                    "taluks": [
+                        "Mawphlang",
+                        "Mylliem",
+                        "Pynursla",
+                        "Shillong"
+                    ]
+                },
+                {
+                    "name": "West Khasi Hills",
+                    "taluks": [
+                        "Mairang",
+                        "Mawthadraishan",
+                        "Nongstoin"
+                    ]
+                },
+                {
+                    "name": "Jaintia Hills",
+                    "taluks": [
+                        "Jowai",
+                        "Khliehriat",
+                        "Thadlaskein"
+                    ]
+                },
+                {
+                    "name": "Garo Hills",
+                    "taluks": [
+                        "Baghmara",
+                        "Dalu",
+                        "Garobadha",
+                        "Resubelpara",
+                        "Tura",
+                        "Williamnagar"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Mizoram",
+            "code": "MZ",
+            "districts": [
+                {
+                    "name": "Aizawl",
+                    "taluks": [
+                        "Aibawk",
+                        "Aizawl",
+                        "Darlawn",
+                        "Phullen",
+                        "Thingsulthliah",
+                        "Tlangnuam"
+                    ]
+                },
+                {
+                    "name": "Lunglei",
+                    "taluks": [
+                        "Bunghmun",
+                        "Hnahthial",
+                        "Lunglei",
+                        "Lungsen"
+                    ]
+                },
+                {
+                    "name": "Champhai",
+                    "taluks": [
+                        "Champhai",
+                        "Khawbung",
+                        "Ngopa"
+                    ]
+                },
+                {
+                    "name": "Kolasib",
+                    "taluks": [
+                        "Bilkhawthlir",
+                        "Kawnpui",
+                        "Kolasib",
+                        "Thingdawl"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Nagaland",
+            "code": "NL",
+            "districts": [
+                {
+                    "name": "Kohima",
+                    "taluks": [
+                        "Chiephobozou",
+                        "Jakhama",
+                        "Kohima",
+                        "Tseminyu"
+                    ]
+                },
+                {
+                    "name": "Dimapur",
+                    "taluks": [
+                        "Chumukedima",
+                        "Dhansiripar",
+                        "Dimapur",
+                        "Medziphema",
+                        "Niuland"
+                    ]
+                },
+                {
+                    "name": "Mokokchung",
+                    "taluks": [
+                        "Changtongya",
+                        "Chuchuyimlang",
+                        "Kobulong",
+                        "Kubolong",
+                        "Longchem",
+                        "Mangkolemba",
+                        "Mokokchung",
+                        "Tuli"
+                    ]
+                },
+                {
+                    "name": "Tuensang",
+                    "taluks": [
+                        "Chare",
+                        "Chessore",
+                        "Kiphire",
+                        "Longkhim",
+                        "Noklak",
+                        "Shamator",
+                        "Siting",
+                        "Tobu",
+                        "Tuensang"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Tripura",
+            "code": "TR",
+            "districts": [
+                {
+                    "name": "West Tripura",
+                    "taluks": [
+                        "Agartala",
+                        "Boxanagar",
+                        "Jirania",
+                        "Mohanpur",
+                        "Nalchar"
+                    ]
+                },
+                {
+                    "name": "Sepahijala",
+                    "taluks": [
+                        "Bishramganj",
+                        "Sonamura"
+                    ]
+                },
+                {
+                    "name": "Dhalai",
+                    "taluks": [
+                        "Ambassa",
+                        "Chawmanu",
+                        "Dumburnagar",
+                        "Kamalpur",
+                        "Manu",
+                        "Salema"
+                    ]
+                },
+                {
+                    "name": "North Tripura",
+                    "taluks": [
+                        "Dasda",
+                        "Kanchanpur",
+                        "Panisagar",
+                        "Pecharthal"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Sikkim",
+            "code": "SK",
+            "districts": [
+                {
+                    "name": "East Sikkim",
+                    "taluks": [
+                        "Gangtok",
+                        "Pakyong",
+                        "Rongli",
+                        "Ranka"
+                    ]
+                },
+                {
+                    "name": "West Sikkim",
+                    "taluks": [
+                        "Dentam",
+                        "Gyalshing",
+                        "Soreng",
+                        "Yuksom"
+                    ]
+                },
+                {
+                    "name": "North Sikkim",
+                    "taluks": [
+                        "Chungthang",
+                        "Kabi",
+                        "Mangan"
+                    ]
+                },
+                {
+                    "name": "South Sikkim",
+                    "taluks": [
+                        "Namchi",
+                        "Ravangla",
+                        "Jorethang",
+                        "Yangang"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Andaman and Nicobar Islands",
+            "code": "AN",
+            "districts": [
+                {
+                    "name": "Nicobar",
+                    "taluks": [
+                        "Car Nicobar",
+                        "Nancowry"
+                    ]
+                },
+                {
+                    "name": "North and Middle Andaman",
+                    "taluks": [
+                        "Diglipur",
+                        "Mayabunder",
+                        "Rangat"
+                    ]
+                },
+                {
+                    "name": "South Andaman",
+                    "taluks": [
+                        "Ferrargunj",
+                        "Little Andaman",
+                        "Port Blair"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Dadra and Nagar Haveli and Daman and Diu",
+            "code": "DN",
+            "districts": [
+                {
+                    "name": "Dadra and Nagar Haveli",
+                    "taluks": [
+                        "Silvassa"
+                    ]
+                },
+                {
+                    "name": "Daman",
+                    "taluks": [
+                        "Daman"
+                    ]
+                },
+                {
+                    "name": "Diu",
+                    "taluks": [
+                        "Diu"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Lakshadweep",
+            "code": "LD",
+            "districts": [
+                {
+                    "name": "Lakshadweep",
+                    "taluks": [
+                        "Agatti",
+                        "Amini",
+                        "Andrott",
+                        "Kavaratti",
+                        "Kalpeni",
+                        "Kadmat",
+                        "Kiltan",
+                        "Chetlat",
+                        "Bitra",
+                        "Minicoy"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Ladakh",
+            "code": "LA",
+            "districts": [
+                {
+                    "name": "Leh",
+                    "taluks": [
+                        "Durbuk",
+                        "Khaltse",
+                        "Leh",
+                        "Nubra",
+                        "Nyoma"
+                    ]
+                },
+                {
+                    "name": "Kargil",
+                    "taluks": [
+                        "Kargil",
+                        "Sankoo",
+                        "Shakar Chiktan",
+                        "Zanskar"
+                    ]
+                }
+            ]
+        }
+    ]
+}

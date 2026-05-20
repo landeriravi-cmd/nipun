@@ -1,0 +1,6 @@
+# If the web server is ever pointed at the backend folder by mistake, deny all HTTP access.
+# The application must be served only via public_html using deploy/hostinger/public/index.php.
+
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>

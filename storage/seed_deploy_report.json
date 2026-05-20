@@ -1,0 +1,44 @@
+{
+    "scenario": "PLOT-2602",
+    "generated_at": "2026-02-26T21:03:08+05:30",
+    "counts": {
+        "courses": 6,
+        "course_subjects": 38,
+        "course_questions": 432,
+        "exam_papers": 18,
+        "course_materials": 18,
+        "course_material_activity": 18,
+        "franchise_applications": 4,
+        "franchise_application_logs": 12,
+        "franchise_payments": 8,
+        "wallet_accounts": 4,
+        "wallet_recharges": 16,
+        "wallet_transactions": 18,
+        "wallet_redemptions": 10,
+        "franchise_course_prices": 24,
+        "students": 8,
+        "franchise_student_tuition": 8,
+        "franchise_tuition_payments": 24,
+        "student_exam_results": 10,
+        "student_exam_attempts": 10,
+        "exam_subject_marks": 37,
+        "student_certificates": 8,
+        "admin_notifications": 12,
+        "notification_logs": 16,
+        "contact_inquiries": 14,
+        "franchise_enquiries": 10,
+        "security_activity_logs": 30
+    },
+    "result_status_distribution": {
+        "passed": 8,
+        "failed": 2
+    },
+    "issues": [],
+    "missing_documents": [],
+    "sample_ids": {
+        "franchise_ids": "1,2,3,4",
+        "student_ids": "1,2,3,4,5,6,7,8",
+        "result_ids": "1,2,3,4,5,6,7,8,9,10",
+        "certificate_ids": "1,2,3,4,5,6,7,8"
+    }
+}
