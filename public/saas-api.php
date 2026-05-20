@@ -2,8 +2,8 @@
 /**
  * Public demo-lead endpoint (landing form). POST JSON + session CSRF.
  */
-require_once __DIR__ . '/config/app_config.php';
-require_once __DIR__ . '/config/database_config.php';
+require_once dirname(__DIR__) . '/config/app_config.php';
+require_once dirname(__DIR__) . '/config/database_config.php';
 
 header('Content-Type: application/json; charset=UTF-8');
 
@@ -191,7 +191,7 @@ try {
     $leadId = (int) $pdo->lastInsertId();
     if ($leadId > 0) {
         $markRate();
-        require_once __DIR__ . '/includes/saas_demo_notify.php';
+        require_once dirname(__DIR__) . '/app/Helpers/saas_demo_notify.php';
         saas_demo_notify_saved($pdo, $fields, $leadId);
     }
 } catch (Throwable $e) {

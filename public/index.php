@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/config/app_config.php';
+require_once dirname(__DIR__) . '/config/app_config.php';
 
 if (empty($_SESSION['saas_csrf_token'])) {
     $_SESSION['saas_csrf_token'] = bin2hex(random_bytes(32));

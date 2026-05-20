@@ -1,14 +1,18 @@
-# Local secrets (same role as sms/api/.env — never commit)
 .env
-config/database.local.php
-*.env.backup*
 .env.backup*
-
-# Composer dependencies
+*.env.backup*
+config/database.local.php
 vendor/
+
+# Storage and Caches
+storage/backups/
+storage/logs/
+storage/cache/
+storage/uploads/
+public/uploads/
 
 # Large archives
 *.rar
 *.zip
 *.tar.gz
-
+*.sql
