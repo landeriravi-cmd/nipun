@@ -65,11 +65,11 @@ class Database {
             return (string) $v;
         };
 
-        $host = $g('DB_HOST', $base['host']);
-        $portRaw = $g('DB_PORT', (string) $base['port']);
-        $dbname = $g('DB_DATABASE', $g('DB_NAME', $base['dbname']));
-        $username = $g('DB_USERNAME', $g('DB_USER', $base['username']));
-        $password = $g('DB_PASSWORD', $base['password']);
+        $host = $g('DB_HOST', $g('MYSQLHOST', $base['host']));
+        $portRaw = $g('DB_PORT', $g('MYSQLPORT', (string) $base['port']));
+        $dbname = $g('DB_DATABASE', $g('MYSQLDATABASE', $g('DB_NAME', $base['dbname'])));
+        $username = $g('DB_USERNAME', $g('MYSQLUSER', $g('DB_USER', $base['username'])));
+        $password = $g('DB_PASSWORD', $g('MYSQLPASSWORD', $base['password']));
         $charset = $g('DB_CHARSET', $base['charset']);
         $port = is_numeric($portRaw) ? (int) $portRaw : (int) $base['port'];
         if ($port <= 0) {
