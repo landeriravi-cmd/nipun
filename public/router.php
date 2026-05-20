@@ -5,12 +5,19 @@
 $uri = urldecode(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH));
 
 if ($uri === '/') {
-    $uri = '/index.php';
+    require __DIR__ . '/index.php';
+    exit;
 }
 
-// 1. If the requested file physically exists in public/, serve it directly.
+// 1. If it's a physical PHP file in public/, require it directly
+if (is_file(__DIR__ . $uri) && pathinfo($uri, PATHINFO_EXTENSION) === 'php') {
+    require __DIR__ . $uri;
+    exit;
+}
+
+// 2. If it's a static asset (css, js, images) in public/, let PHP serve it
 if (is_file(__DIR__ . $uri)) {
-    return false; // Let PHP's built-in server handle it natively
+    return false;
 }
 
 // 2. Map legacy URLs to the new app/Controllers structure
