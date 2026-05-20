@@ -4,10 +4,13 @@
 
 $uri = urldecode(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH));
 
-// 1. If the requested file or directory physically exists in public/, serve it directly.
-// E.g., /assets/css/style.css, /index.php, /saas-api.php
-if ($uri !== '/' && file_exists(__DIR__ . $uri)) {
-    return false; // Tells the built-in PHP server to serve the static file as-is
+if ($uri === '/') {
+    $uri = '/index.php';
+}
+
+// 1. If the requested file physically exists in public/, serve it directly.
+if (is_file(__DIR__ . $uri)) {
+    return false; // Let PHP's built-in server handle it natively
 }
 
 // 2. Map legacy URLs to the new app/Controllers structure
@@ -24,12 +27,6 @@ if (is_file($controllerPath)) {
 $controllerIndexPath = $controllerBase . rtrim($uri, '/') . '/index.php';
 if (is_file($controllerIndexPath)) {
     require $controllerIndexPath;
-    exit;
-}
-
-// 3. Fallback to index.php for the home page or completely unknown routes
-if ($uri === '/' || $uri === '/index.php') {
-    require __DIR__ . '/index.php';
     exit;
 }
 
