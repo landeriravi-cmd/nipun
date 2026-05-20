@@ -137,7 +137,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'colle
         ]);
 
         $pdo->commit();
-        header('Location: fee-receipt.php?id=' . $receiptId . '&print=1');
+        header('Location: fees-receipt.php?id=' . $receiptId . '&print=1');
         exit;
     } catch (Throwable $e) {
         if ($pdo->inTransaction()) {
@@ -445,7 +445,7 @@ $balanceDue = $dueSnapshot ? (float) ($dueSnapshot['balance_due'] ?? 0) : 0.0;
                                     <p class="text-xs text-gray-500"><?= htmlspecialchars((string) ($r['receipt_no'] ?? ''), ENT_QUOTES, 'UTF-8') ?> · <?= htmlspecialchars((string) ($r['receipt_date'] ?? ''), ENT_QUOTES, 'UTF-8') ?> · <?= htmlspecialchars((string) ($r['payment_mode'] ?? ''), ENT_QUOTES, 'UTF-8') ?></p>
                                     <div class="flex justify-between mt-1">
                                         <strong class="text-sm">₹<?= number_format((float) ($r['net_amount'] ?? 0), 2) ?></strong>
-                                        <a href="fee-receipt.php?id=<?= (int) ($r['id'] ?? 0) ?>" target="_blank" rel="noopener" class="text-xs font-semibold text-primary">View</a>
+                                        <a href="fees-receipt.php?id=<?= (int) ($r['id'] ?? 0) ?>" target="_blank" rel="noopener" class="text-xs font-semibold text-primary">View</a>
                                     </div>
                                 </li>
                             <?php endforeach; ?>

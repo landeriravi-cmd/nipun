@@ -137,7 +137,7 @@ require __DIR__ . '/includes/fees-report-layout-start.php';
                             <td class="px-4 py-3"><?= htmlspecialchars((string) ($txRow['payment_mode'] ?? ''), ENT_QUOTES, 'UTF-8') ?></td>
                             <td class="px-4 py-3 text-right font-bold text-primary">₹<?= number_format((float) ($txRow['net_amount'] ?? 0), 2) ?></td>
                             <td class="px-4 py-3 text-right">
-                                <a href="fee-receipt.php?id=<?= (int) ($txRow['id'] ?? 0) ?>" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-gray-200 text-xs font-semibold hover:bg-gray-50">View</a>
+                                <a href="fees-receipt.php?id=<?= (int) ($txRow['id'] ?? 0) ?>" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-gray-200 text-xs font-semibold hover:bg-gray-50">View</a>
                             </td>
                         </tr>
                     <?php endforeach; ?>

@@ -238,7 +238,7 @@ $yearQ = urlencode($academicYear);
                                     </div>
                                     <div class="text-right shrink-0">
                                         <p class="font-bold text-sm text-emerald-700">₹<?= number_format((float) ($r['net_amount'] ?? 0), 0) ?></p>
-                                        <a href="fee-receipt.php?id=<?= (int) ($r['id'] ?? 0) ?>&print=1" target="_blank" class="text-[10px] font-semibold text-primary">Print</a>
+                                        <a href="fees-receipt.php?id=<?= (int) ($r['id'] ?? 0) ?>&print=1" target="_blank" class="text-[10px] font-semibold text-primary">Print</a>
                                     </div>
                                 </div>
                             </li>

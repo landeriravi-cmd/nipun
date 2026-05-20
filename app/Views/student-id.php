@@ -1,9 +1,9 @@
 <?php
 
-require_once __DIR__ . '/config/database_config.php';
-require_once __DIR__ . '/includes/student_batches.php';
-require_once __DIR__ . '/includes/student_id_card_html_builder.php';
-require_once __DIR__ . '/includes/marks_card_html_builder.php';
+require_once dirname(__DIR__, 2) . '/config/database_config.php';
+require_once dirname(__DIR__) . '/Helpers/student_batches.php';
+require_once dirname(__DIR__) . '/Helpers/student_id_card_html_builder.php';
+require_once dirname(__DIR__) . '/Helpers/marks_card_html_builder.php';
 
 $pdo = Database::getInstance()->getConnection();
 ensureStudentBatchesSchema($pdo);

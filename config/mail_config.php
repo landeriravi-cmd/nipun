@@ -10,9 +10,11 @@ define('SMTP_HOST', 'smtpout.secureserver.net');
 define('SMTP_PORT', 465); // 465 for SSL, 587 for TLS
 define('SMTP_ENCRYPTION', 'ssl'); // 'ssl' or 'tls'
 
+require_once __DIR__ . '/app_config.php';
+
 // Credentials - Update these!
-define('SMTP_USERNAME', 'info@nipunindiaedu.com'); // e.g., info@nipunindia.com
-define('SMTP_PASSWORD', 'Nipun@1234');
+define('SMTP_USERNAME', getenv('SMTP_USERNAME') ?: 'info@nipunindiaedu.com');
+define('SMTP_PASSWORD', getenv('SMTP_PASSWORD') ?: '');
 
 // Sender Details
 define('MAIL_FROM_ADDRESS', 'info@nipunindiaedu.com'); // Should match SMTP_USERNAME
